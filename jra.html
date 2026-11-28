@@ -91,6 +91,7 @@
     .rank-badge { font-size: 10px; padding: 1px 6px; }
     .h-name-row { gap: 4px; }
     .h-name-txt { font-size: 12px; }
+    .h-name-txt.h-name-long { font-size: 10px; letter-spacing: -0.03em; }
 
     /* スマホ幅: 印・馬番・馬名を詰めて短評の可読幅を確保する */
     @media (max-width: 430px) {
@@ -99,6 +100,7 @@
       .race-card table th:nth-child(3), .race-card table td:nth-child(3) { width: 102px !important; padding: 6px 4px !important; }
       .race-card table td:nth-child(4) { font-size: 10.5px !important; line-height: 1.4 !important; padding: 6px 4px !important; }
       .h-name-txt { font-size: 10.5px; letter-spacing: -0.02em; }
+      .h-name-txt.h-name-long { font-size: 9.4px; letter-spacing: -0.04em; }
     }
   </style>
 </head>
@@ -131,8 +133,8 @@
     <div class="feature-box">
       <div class="feature-title">🏆 11/29(日) の注目レース！</div>
       <div class="feature-desc">
-        東京12R：<strong>ジャパンC (G1) 15:40 芝2400m ◎6 マスカレードボール</strong><br>
-京都11R：<strong>オータムリーフS 15:15 ダ1400m ◎11 ニシキギミッチー</strong>
+        東京12R：<strong>ジャパンC (G1) <span style="white-space:nowrap;">15:40 芝2400m ◎6 マスカレードボール</span></strong><br>
+京都11R：<strong>オータムリーフS <span style="white-space:nowrap;">15:15 ダ1400m ◎11 ニシキギミッチー</span></strong>
       </div>
     </div>
 
@@ -200,7 +202,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ダノンアイコニック</div>
+              <div class="h-name-txt h-name-long">ダノンアイコニック</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">モレイラ</div>
           </td>
@@ -214,7 +216,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">フェスティヴガッツ</div>
+              <div class="h-name-txt h-name-long">フェスティヴガッツ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">丹内</div>
           </td>
@@ -242,7 +244,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ディーヴァレギオン</div>
+              <div class="h-name-txt h-name-long">ディーヴァレギオン</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">Ｃデムーロ</div>
           </td>
@@ -256,7 +258,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">シュートザワークス</div>
+              <div class="h-name-txt h-name-long">シュートザワークス</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">横山武</div>
           </td>
@@ -330,7 +332,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ブラスオルケスター</div>
+              <div class="h-name-txt h-name-long">ブラスオルケスター</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">ルメール</div>
           </td>
@@ -446,7 +448,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">エコロガルディア</div>
+              <div class="h-name-txt h-name-long">エコロガルディア</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">丹内</div>
           </td>
@@ -548,7 +550,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ダンシングアワー</div>
+              <div class="h-name-txt h-name-long">ダンシングアワー</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">マーカンド</div>
           </td>
@@ -562,7 +564,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">バクソウシャチョウ</div>
+              <div class="h-name-txt h-name-long">バクソウシャチョウ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">戸崎圭</div>
           </td>
@@ -576,7 +578,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">インワンズブラッド</div>
+              <div class="h-name-txt h-name-long">インワンズブラッド</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">坂井</div>
           </td>
@@ -664,7 +666,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">クラウドレススカイ</div>
+              <div class="h-name-txt h-name-long">クラウドレススカイ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">Ｃデムーロ</div>
           </td>
@@ -678,7 +680,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">タイセイルーセント</div>
+              <div class="h-name-txt h-name-long">タイセイルーセント</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">ムーア</div>
           </td>
@@ -706,7 +708,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ジョンディミーレ</div>
+              <div class="h-name-txt h-name-long">ジョンディミーレ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">荻野極</div>
           </td>
@@ -780,7 +782,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">レジューノワール</div>
+              <div class="h-name-txt h-name-long">レジューノワール</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">ルメール</div>
           </td>
@@ -808,7 +810,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">リアライズプリマ</div>
+              <div class="h-name-txt h-name-long">リアライズプリマ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">マーカンド</div>
           </td>
@@ -836,7 +838,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ガガインフェルノ</div>
+              <div class="h-name-txt h-name-long">ガガインフェルノ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">武豊</div>
           </td>
@@ -896,7 +898,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">タイセイフレッサ</div>
+              <div class="h-name-txt h-name-long">タイセイフレッサ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">戸崎圭</div>
           </td>
@@ -910,7 +912,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">マーガレットクレア</div>
+              <div class="h-name-txt h-name-long">マーガレットクレア</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">武豊</div>
           </td>
@@ -924,7 +926,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ルージュナリッシュ</div>
+              <div class="h-name-txt h-name-long">ルージュナリッシュ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">大野</div>
           </td>
@@ -952,7 +954,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">オテンバプリンセス</div>
+              <div class="h-name-txt h-name-long">オテンバプリンセス</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">マーカンド</div>
           </td>
@@ -1054,7 +1056,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">アナザーフェイス</div>
+              <div class="h-name-txt h-name-long">アナザーフェイス</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">荻野極</div>
           </td>
@@ -1128,7 +1130,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ウィンターブリーズ</div>
+              <div class="h-name-txt h-name-long">ウィンターブリーズ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">ルメール</div>
           </td>
@@ -1156,7 +1158,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">サトノヘラクレス</div>
+              <div class="h-name-txt h-name-long">サトノヘラクレス</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">ムーア</div>
           </td>
@@ -1170,7 +1172,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">サイモンレコルト</div>
+              <div class="h-name-txt h-name-long">サイモンレコルト</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">岩田望</div>
           </td>
@@ -1244,7 +1246,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">アルカディアカフェ</div>
+              <div class="h-name-txt h-name-long">アルカディアカフェ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">ムーア</div>
           </td>
@@ -1286,7 +1288,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ベアアッコチャン</div>
+              <div class="h-name-txt h-name-long">ベアアッコチャン</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">横山武</div>
           </td>
@@ -1360,7 +1362,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ローベルクランツ</div>
+              <div class="h-name-txt h-name-long">ローベルクランツ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">Ｃデムーロ</div>
           </td>
@@ -1402,7 +1404,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">アスクコモンタレヴ</div>
+              <div class="h-name-txt h-name-long">アスクコモンタレヴ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">武豊</div>
           </td>
@@ -1476,7 +1478,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">マスカレードボール</div>
+              <div class="h-name-txt h-name-long">マスカレードボール</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">ルメール</div>
           </td>
@@ -1518,7 +1520,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">クロワデュノール</div>
+              <div class="h-name-txt h-name-long">クロワデュノール</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">Ｃデムーロ</div>
           </td>
@@ -1620,7 +1622,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">リアルメッセージ</div>
+              <div class="h-name-txt h-name-long">リアルメッセージ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">吉村</div>
           </td>
@@ -1634,7 +1636,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ヴィクトマインド</div>
+              <div class="h-name-txt h-name-long">ヴィクトマインド</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">松山</div>
           </td>
@@ -1648,7 +1650,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">フェイマスウルフ</div>
+              <div class="h-name-txt h-name-long">フェイマスウルフ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">幸</div>
           </td>
@@ -1708,7 +1710,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">サウンドファイト</div>
+              <div class="h-name-txt h-name-long">サウンドファイト</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">田山</div>
           </td>
@@ -1722,7 +1724,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">エイシンジュゲム</div>
+              <div class="h-name-txt h-name-long">エイシンジュゲム</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">北村友</div>
           </td>
@@ -1852,7 +1854,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">メイショウカサミラ</div>
+              <div class="h-name-txt h-name-long">メイショウカサミラ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">太宰</div>
           </td>
@@ -1954,7 +1956,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">テーオーカイザー</div>
+              <div class="h-name-txt h-name-long">テーオーカイザー</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">川田</div>
           </td>
@@ -1982,7 +1984,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">サトノリシャール</div>
+              <div class="h-name-txt h-name-long">サトノリシャール</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">岩田康</div>
           </td>
@@ -1996,7 +1998,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">エンダードラゴン</div>
+              <div class="h-name-txt h-name-long">エンダードラゴン</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">浜中</div>
           </td>
@@ -2098,7 +2100,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">マイネルニコラス</div>
+              <div class="h-name-txt h-name-long">マイネルニコラス</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">草野</div>
           </td>
@@ -2186,7 +2188,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ロードマイラヴァー</div>
+              <div class="h-name-txt h-name-long">ロードマイラヴァー</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">西村淳</div>
           </td>
@@ -2214,7 +2216,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ミッキーリチャード</div>
+              <div class="h-name-txt h-name-long">ミッキーリチャード</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">浜中</div>
           </td>
@@ -2228,7 +2230,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">アワードストーリー</div>
+              <div class="h-name-txt h-name-long">アワードストーリー</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">角田和</div>
           </td>
@@ -2288,7 +2290,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">マーゴットバディ</div>
+              <div class="h-name-txt h-name-long">マーゴットバディ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">鮫島駿</div>
           </td>
@@ -2302,7 +2304,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ビービーバザーク</div>
+              <div class="h-name-txt h-name-long">ビービーバザーク</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">浜中</div>
           </td>
@@ -2316,7 +2318,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">エイシンティザー</div>
+              <div class="h-name-txt h-name-long">エイシンティザー</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">川田</div>
           </td>
@@ -2344,7 +2346,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">アラムシャピラス</div>
+              <div class="h-name-txt h-name-long">アラムシャピラス</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">松山</div>
           </td>
@@ -2404,7 +2406,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">レッドヴァリアート</div>
+              <div class="h-name-txt h-name-long">レッドヴァリアート</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">西村淳</div>
           </td>
@@ -2534,7 +2536,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">セーニョレガーレ</div>
+              <div class="h-name-txt h-name-long">セーニョレガーレ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">斎藤</div>
           </td>
@@ -2664,7 +2666,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ゴッドエスパーダ</div>
+              <div class="h-name-txt h-name-long">ゴッドエスパーダ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">角田和</div>
           </td>
@@ -2678,7 +2680,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ハリウッドブルース</div>
+              <div class="h-name-txt h-name-long">ハリウッドブルース</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">斎藤</div>
           </td>
@@ -2692,7 +2694,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">マンオブザマッチ</div>
+              <div class="h-name-txt h-name-long">マンオブザマッチ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">鮫島駿</div>
           </td>
@@ -2752,7 +2754,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ニシキギミッチー</div>
+              <div class="h-name-txt h-name-long">ニシキギミッチー</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">北村友</div>
           </td>
@@ -2766,7 +2768,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ハワイアンタイム</div>
+              <div class="h-name-txt h-name-long">ハワイアンタイム</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">太宰</div>
           </td>
@@ -2794,7 +2796,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">シゲルショウグン</div>
+              <div class="h-name-txt h-name-long">シゲルショウグン</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">田口</div>
           </td>
@@ -2808,7 +2810,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">アスクアイルビゼア</div>
+              <div class="h-name-txt h-name-long">アスクアイルビゼア</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">岩田康</div>
           </td>
@@ -2882,7 +2884,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">エーティーマクフィ</div>
+              <div class="h-name-txt h-name-long">エーティーマクフィ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">富田</div>
           </td>
@@ -2910,7 +2912,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">インビンシブルパパ</div>
+              <div class="h-name-txt h-name-long">インビンシブルパパ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">小沢</div>
           </td>
@@ -3001,7 +3003,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ギルデッドグロス</div><span class="rank-badge rank-3">3着</span>
+              <div class="h-name-txt h-name-long">ギルデッドグロス</div><span class="rank-badge rank-3">3着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">ルメール 56.0</div>
           </td>
@@ -3015,7 +3017,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">エプリダルジャン</div>
+              <div class="h-name-txt h-name-long">エプリダルジャン</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">菅原明 56.0</div>
           </td>
@@ -3043,7 +3045,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">レジームチェンジ</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">レジームチェンジ</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">ビュイック 56.0</div>
           </td>
@@ -3117,7 +3119,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">イントゥーザブルー</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">イントゥーザブルー</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">佐々木 56.0</div>
           </td>
@@ -3159,7 +3161,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ドッカイッチャッテ</div>
+              <div class="h-name-txt h-name-long">ドッカイッチャッテ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">内田博 55.0</div>
           </td>
@@ -3247,7 +3249,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">フォンテキアーラ</div>
+              <div class="h-name-txt h-name-long">フォンテキアーラ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">マーカンド 55.0</div>
           </td>
@@ -3335,7 +3337,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">レグルステソーロ</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">レグルステソーロ</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">木幡巧 56.0</div>
           </td>
@@ -3349,7 +3351,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ゾディアカルライト</div>
+              <div class="h-name-txt h-name-long">ゾディアカルライト</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">マーカンド 56.0</div>
           </td>
@@ -3363,7 +3365,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">アイビーチャッカリ</div>
+              <div class="h-name-txt h-name-long">アイビーチャッカリ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">横山武 55.0</div>
           </td>
@@ -3377,7 +3379,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">メイクユーハッピー</div>
+              <div class="h-name-txt h-name-long">メイクユーハッピー</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">木幡育 56.0</div>
           </td>
@@ -3479,7 +3481,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">フロレゾンシチー</div><span class="rank-badge rank-sub">5着</span>
+              <div class="h-name-txt h-name-long">フロレゾンシチー</div><span class="rank-badge rank-sub">5着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">津村 56.0</div>
           </td>
@@ -3567,7 +3569,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">スムーズセイリング</div>
+              <div class="h-name-txt h-name-long">スムーズセイリング</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">ビュイック 56.0</div>
           </td>
@@ -3581,7 +3583,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">リアライズアビオン</div><span class="rank-badge rank-sub">5着</span>
+              <div class="h-name-txt h-name-long">リアライズアビオン</div><span class="rank-badge rank-sub">5着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">プーシャン 56.0</div>
           </td>
@@ -3609,7 +3611,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ムーチョブロンコ</div><span class="rank-badge rank-sub">4着</span>
+              <div class="h-name-txt h-name-long">ムーチョブロンコ</div><span class="rank-badge rank-sub">4着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">岩田康 56.0</div>
           </td>
@@ -3683,7 +3685,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">グランドスウェル</div><span class="rank-badge rank-3">3着</span>
+              <div class="h-name-txt h-name-long">グランドスウェル</div><span class="rank-badge rank-3">3着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">荻野極 56.0</div>
           </td>
@@ -3711,7 +3713,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ジェネラスキング</div>
+              <div class="h-name-txt h-name-long">ジェネラスキング</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">横山武 56.0</div>
           </td>
@@ -3725,7 +3727,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">クアッドフォルツァ</div><span class="rank-badge rank-sub">4着</span>
+              <div class="h-name-txt h-name-long">クアッドフォルツァ</div><span class="rank-badge rank-sub">4着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">丹内 56.0</div>
           </td>
@@ -3799,7 +3801,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">フィールドノート</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">フィールドノート</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">ルメール 58.0</div>
           </td>
@@ -3841,7 +3843,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">コルテオソレイユ</div>
+              <div class="h-name-txt h-name-long">コルテオソレイユ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">マーカンド 57.0</div>
           </td>
@@ -3855,7 +3857,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ミッキーダムール</div><span class="rank-badge rank-1">1着</span>
+              <div class="h-name-txt h-name-long">ミッキーダムール</div><span class="rank-badge rank-1">1着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">ムーア 57.0</div>
           </td>
@@ -3915,7 +3917,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">インナーパッション</div><span class="rank-badge rank-3">3着</span>
+              <div class="h-name-txt h-name-long">インナーパッション</div><span class="rank-badge rank-3">3着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">マーカンド 56.0</div>
           </td>
@@ -3943,7 +3945,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ウィロークリーク</div><span class="rank-badge rank-1">1着</span>
+              <div class="h-name-txt h-name-long">ウィロークリーク</div><span class="rank-badge rank-1">1着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">ルメール 56.0</div>
           </td>
@@ -4031,7 +4033,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">マジッククッキー</div><span class="rank-badge rank-1">1着</span>
+              <div class="h-name-txt h-name-long">マジッククッキー</div><span class="rank-badge rank-1">1着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">マーカンド 57.0</div>
           </td>
@@ -4045,7 +4047,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">セギレエルビエント</div>
+              <div class="h-name-txt h-name-long">セギレエルビエント</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">荻野極 56.0</div>
           </td>
@@ -4059,7 +4061,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ジャンヌドゥレーヴ</div><span class="rank-badge rank-3">3着</span>
+              <div class="h-name-txt h-name-long">ジャンヌドゥレーヴ</div><span class="rank-badge rank-3">3着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">中井 55.0</div>
           </td>
@@ -4161,7 +4163,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">カヴァレリッツォ</div><span class="rank-badge rank-1">1着</span>
+              <div class="h-name-txt h-name-long">カヴァレリッツォ</div><span class="rank-badge rank-1">1着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">マーカンド 56.0</div>
           </td>
@@ -4175,7 +4177,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">アドマイヤクワッズ</div>
+              <div class="h-name-txt h-name-long">アドマイヤクワッズ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">バルザロー 56.0</div>
           </td>
@@ -4203,7 +4205,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ウイントワイライト</div>
+              <div class="h-name-txt h-name-long">ウイントワイライト</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">横山典 55.0</div>
           </td>
@@ -4305,7 +4307,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ヴォートセレスト</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">ヴォートセレスト</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">ビュイック 56.0</div>
           </td>
@@ -4319,7 +4321,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ディヒターリーベ</div>
+              <div class="h-name-txt h-name-long">ディヒターリーベ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">マーカンド 56.0</div>
           </td>
@@ -4379,7 +4381,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">エルダークローネ</div>
+              <div class="h-name-txt h-name-long">エルダークローネ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">モレイラ 56.0</div>
           </td>
@@ -4393,7 +4395,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ドラゴンジョルノ</div><span class="rank-badge rank-1">1着</span>
+              <div class="h-name-txt h-name-long">ドラゴンジョルノ</div><span class="rank-badge rank-1">1着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">Ｃデムーロ 56.0</div>
           </td>
@@ -4407,7 +4409,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">センチュリースカイ</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">センチュリースカイ</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">坂井 56.0</div>
           </td>
@@ -4495,7 +4497,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">タイセイブリオン</div><span class="rank-badge rank-3">3着</span>
+              <div class="h-name-txt h-name-long">タイセイブリオン</div><span class="rank-badge rank-3">3着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">モレイラ 56.0</div>
           </td>
@@ -4509,7 +4511,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ベラジオアゲーラ</div>
+              <div class="h-name-txt h-name-long">ベラジオアゲーラ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">北村友 56.0</div>
           </td>
@@ -4523,7 +4525,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">サイモンホライズン</div>
+              <div class="h-name-txt h-name-long">サイモンホライズン</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">永島 54.0</div>
           </td>
@@ -4537,7 +4539,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">アブソリュートガイ</div>
+              <div class="h-name-txt h-name-long">アブソリュートガイ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">田山 55.0</div>
           </td>
@@ -4611,7 +4613,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ブロッサムスピア</div><span class="rank-badge rank-1">1着</span>
+              <div class="h-name-txt h-name-long">ブロッサムスピア</div><span class="rank-badge rank-1">1着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">モレイラ 56.0</div>
           </td>
@@ -4639,7 +4641,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">アドマイヤキングス</div>
+              <div class="h-name-txt h-name-long">アドマイヤキングス</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">Ｃデムーロ 56.0</div>
           </td>
@@ -4653,7 +4655,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ブラックミューズ</div>
+              <div class="h-name-txt h-name-long">ブラックミューズ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">池添 55.0</div>
           </td>
@@ -4783,7 +4785,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">リードアクトレス</div><span class="rank-badge rank-sub">4着</span>
+              <div class="h-name-txt h-name-long">リードアクトレス</div><span class="rank-badge rank-sub">4着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">小野寺 58.0</div>
           </td>
@@ -4857,7 +4859,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">エイカイコールマン</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">エイカイコールマン</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">Ｃデムーロ 56.0</div>
           </td>
@@ -4871,7 +4873,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ビッグスペンダー</div><span class="rank-badge rank-3">3着</span>
+              <div class="h-name-txt h-name-long">ビッグスペンダー</div><span class="rank-badge rank-3">3着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">モレイラ 56.0</div>
           </td>
@@ -5001,7 +5003,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">エールドカナロア</div>
+              <div class="h-name-txt h-name-long">エールドカナロア</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">池添 56.0</div>
           </td>
@@ -5089,7 +5091,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">コスモフィレンツェ</div>
+              <div class="h-name-txt h-name-long">コスモフィレンツェ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">幸 56.0</div>
           </td>
@@ -5103,7 +5105,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">アドマイヤシュラ</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">アドマイヤシュラ</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">Ｃデムーロ 54.0</div>
           </td>
@@ -5131,7 +5133,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">スマートティアナ</div><span class="rank-badge rank-3">3着</span>
+              <div class="h-name-txt h-name-long">スマートティアナ</div><span class="rank-badge rank-3">3着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">岩田望 54.0</div>
           </td>
@@ -5219,7 +5221,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">フェアリーライズ</div><span class="rank-badge rank-3">3着</span>
+              <div class="h-name-txt h-name-long">フェアリーライズ</div><span class="rank-badge rank-3">3着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">川須 55.0</div>
           </td>
@@ -5233,7 +5235,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">サヨノジャンボリー</div>
+              <div class="h-name-txt h-name-long">サヨノジャンボリー</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">吉村 58.0</div>
           </td>
@@ -5247,7 +5249,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ダノンモンテローザ</div><span class="rank-badge rank-sub">4着</span>
+              <div class="h-name-txt h-name-long">ダノンモンテローザ</div><span class="rank-badge rank-sub">4着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">岩田望 58.0</div>
           </td>
@@ -5307,7 +5309,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">アートレスマインド</div>
+              <div class="h-name-txt h-name-long">アートレスマインド</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">Ｃデムーロ 56.0</div>
           </td>
@@ -5349,7 +5351,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ナイトスラッガー</div><span class="rank-badge rank-3">3着</span>
+              <div class="h-name-txt h-name-long">ナイトスラッガー</div><span class="rank-badge rank-3">3着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">モレイラ 56.0</div>
           </td>
@@ -5363,7 +5365,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ジーニアスバローズ</div><span class="rank-badge rank-sub">5着</span>
+              <div class="h-name-txt h-name-long">ジーニアスバローズ</div><span class="rank-badge rank-sub">5着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">松若 55.0</div>
           </td>
@@ -5423,7 +5425,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">キタサンダムール</div>
+              <div class="h-name-txt h-name-long">キタサンダムール</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">田山 54.0</div>
           </td>
@@ -5451,7 +5453,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">セブンマジシャン</div>
+              <div class="h-name-txt h-name-long">セブンマジシャン</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">斎藤 56.0</div>
           </td>
@@ -5553,7 +5555,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ゴールデンプロミス</div><span class="rank-badge rank-1">1着</span>
+              <div class="h-name-txt h-name-long">ゴールデンプロミス</div><span class="rank-badge rank-1">1着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">坂井 56.0</div>
           </td>
@@ -5567,7 +5569,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ノヴァヴェローチェ</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">ノヴァヴェローチェ</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">北村友 56.0</div>
           </td>
@@ -5581,7 +5583,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ショウナンバトレニ</div><span class="rank-badge rank-3">3着</span>
+              <div class="h-name-txt h-name-long">ショウナンバトレニ</div><span class="rank-badge rank-3">3着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">松山 56.0</div>
           </td>
@@ -5595,7 +5597,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">シャローチャンプ</div><span class="rank-badge rank-sub">4着</span>
+              <div class="h-name-txt h-name-long">シャローチャンプ</div><span class="rank-badge rank-sub">4着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">Ｃデムーロ 56.0</div>
           </td>
@@ -5669,7 +5671,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">マウンテンバローズ</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">マウンテンバローズ</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">川田 57.0</div>
           </td>
@@ -5802,7 +5804,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">イントゥーザブルー</div>
+              <div class="h-name-txt h-name-long">イントゥーザブルー</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">佐々木 56.0</div>
           </td>
@@ -5816,7 +5818,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ジーティーイレブン</div><span class="rank-badge rank-sub">4着</span>
+              <div class="h-name-txt h-name-long">ジーティーイレブン</div><span class="rank-badge rank-sub">4着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">坂井 55.0</div>
           </td>
@@ -5830,7 +5832,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">タイセイパーシスト</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">タイセイパーシスト</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">岩田望 56.0</div>
           </td>
@@ -5904,7 +5906,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ソウカイウォーリア</div><span class="rank-badge rank-sub">4着</span>
+              <div class="h-name-txt h-name-long">ソウカイウォーリア</div><span class="rank-badge rank-sub">4着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">横山武 56.0</div>
           </td>
@@ -5918,7 +5920,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ダディーズレガリア</div>
+              <div class="h-name-txt h-name-long">ダディーズレガリア</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">松山 56.0</div>
           </td>
@@ -5932,7 +5934,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ルギッドドランジュ</div>
+              <div class="h-name-txt h-name-long">ルギッドドランジュ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">北村友 55.0</div>
           </td>
@@ -5946,7 +5948,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">プレシャスローズ</div>
+              <div class="h-name-txt h-name-long">プレシャスローズ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">佐々木 55.0</div>
           </td>
@@ -6006,7 +6008,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">アスクゴクジョウ</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">アスクゴクジョウ</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">Ｃデムーロ 56.0</div>
           </td>
@@ -6034,7 +6036,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">サーギュスターヴ</div><span class="rank-badge rank-sub">4着</span>
+              <div class="h-name-txt h-name-long">サーギュスターヴ</div><span class="rank-badge rank-sub">4着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">木幡巧 56.0</div>
           </td>
@@ -6062,7 +6064,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ルフトシュピール</div>
+              <div class="h-name-txt h-name-long">ルフトシュピール</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">モレイラ 55.0</div>
           </td>
@@ -6122,7 +6124,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">リズムオブサンダー</div><span class="rank-badge rank-1">1着</span>
+              <div class="h-name-txt h-name-long">リズムオブサンダー</div><span class="rank-badge rank-1">1着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">ルメール 56.0</div>
           </td>
@@ -6136,7 +6138,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">メジャーシンガー</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">メジャーシンガー</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">モレイラ 56.0</div>
           </td>
@@ -6238,7 +6240,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ウィンザーグレース</div><span class="rank-badge rank-1">1着</span>
+              <div class="h-name-txt h-name-long">ウィンザーグレース</div><span class="rank-badge rank-1">1着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">Ｃデムーロ 55.0</div>
           </td>
@@ -6252,7 +6254,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">アンベールフォート</div><span class="rank-badge rank-sub">4着</span>
+              <div class="h-name-txt h-name-long">アンベールフォート</div><span class="rank-badge rank-sub">4着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">マーカンド 55.0</div>
           </td>
@@ -6280,7 +6282,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">プランタンレーヴ</div><span class="rank-badge rank-sub">5着</span>
+              <div class="h-name-txt h-name-long">プランタンレーヴ</div><span class="rank-badge rank-sub">5着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">松山 55.0</div>
           </td>
@@ -6368,7 +6370,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ヴォラーレジャン</div><span class="rank-badge rank-1">1着</span>
+              <div class="h-name-txt h-name-long">ヴォラーレジャン</div><span class="rank-badge rank-1">1着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">松山 56.0</div>
           </td>
@@ -6382,7 +6384,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">スイートリベンジ</div>
+              <div class="h-name-txt h-name-long">スイートリベンジ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">武豊 56.0</div>
           </td>
@@ -6396,7 +6398,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ジャスパーレビン</div><span class="rank-badge rank-3">3着</span>
+              <div class="h-name-txt h-name-long">ジャスパーレビン</div><span class="rank-badge rank-3">3着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">戸崎圭 56.0</div>
           </td>
@@ -6470,7 +6472,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">スタームーンナイト</div>
+              <div class="h-name-txt h-name-long">スタームーンナイト</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">横山武 57.0</div>
           </td>
@@ -6484,7 +6486,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ゴールドブレイズ</div><span class="rank-badge rank-1">1着</span>
+              <div class="h-name-txt h-name-long">ゴールドブレイズ</div><span class="rank-badge rank-1">1着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">長浜 56.0</div>
           </td>
@@ -6586,7 +6588,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">マーゴットサンズ</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">マーゴットサンズ</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">川田 55.0</div>
           </td>
@@ -6642,7 +6644,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">レディゴディヴァ</div>
+              <div class="h-name-txt h-name-long">レディゴディヴァ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">松山 56.0</div>
           </td>
@@ -6730,7 +6732,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">エリプティクカーブ</div><span class="rank-badge rank-sub">5着</span>
+              <div class="h-name-txt h-name-long">エリプティクカーブ</div><span class="rank-badge rank-sub">5着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">横山武 56.0</div>
           </td>
@@ -6758,7 +6760,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">カレンラップスター</div>
+              <div class="h-name-txt h-name-long">カレンラップスター</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">津村 58.0</div>
           </td>
@@ -6818,7 +6820,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">コズミックダンサー</div><span class="rank-badge rank-sub">4着</span>
+              <div class="h-name-txt h-name-long">コズミックダンサー</div><span class="rank-badge rank-sub">4着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">Ｃデムーロ 56.0</div>
           </td>
@@ -6832,7 +6834,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ロングウェイホーム</div>
+              <div class="h-name-txt h-name-long">ロングウェイホーム</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">モレイラ 57.0</div>
           </td>
@@ -6846,7 +6848,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ペンナヴェローチェ</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">ペンナヴェローチェ</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">岩田望 57.0</div>
           </td>
@@ -6860,7 +6862,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ビービーアジャイル</div><span class="rank-badge rank-3">3着</span>
+              <div class="h-name-txt h-name-long">ビービーアジャイル</div><span class="rank-badge rank-3">3着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">ルメール 54.0</div>
           </td>
@@ -6948,7 +6950,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ショウナンガレオン</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">ショウナンガレオン</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">鮫島駿 56.0</div>
           </td>
@@ -6990,7 +6992,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">オンユアマークス</div><span class="rank-badge rank-1">1着</span>
+              <div class="h-name-txt h-name-long">オンユアマークス</div><span class="rank-badge rank-1">1着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">武豊 56.0</div>
           </td>
@@ -7064,7 +7066,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">タイセイアストロ</div>
+              <div class="h-name-txt h-name-long">タイセイアストロ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">モレイラ 57.0</div>
           </td>
@@ -7106,7 +7108,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">アドマイヤウルトラ</div><span class="rank-badge rank-sub">4着</span>
+              <div class="h-name-txt h-name-long">アドマイヤウルトラ</div><span class="rank-badge rank-sub">4着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">岩田望 57.0</div>
           </td>
@@ -7180,7 +7182,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">アルビオンライズ</div>
+              <div class="h-name-txt h-name-long">アルビオンライズ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">小林美 54.0</div>
           </td>
@@ -7208,7 +7210,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">サノノソルジャー</div><span class="rank-badge rank-1">1着</span>
+              <div class="h-name-txt h-name-long">サノノソルジャー</div><span class="rank-badge rank-1">1着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">丹内 56.0</div>
           </td>
@@ -7222,7 +7224,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">アイビーカイロス</div>
+              <div class="h-name-txt h-name-long">アイビーカイロス</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">富田 55.0</div>
           </td>
@@ -7282,7 +7284,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ルージュボニート</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">ルージュボニート</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">荻野極 54.0</div>
           </td>
@@ -7398,7 +7400,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">キープシャイニング</div><span class="rank-badge rank-1">1着</span>
+              <div class="h-name-txt h-name-long">キープシャイニング</div><span class="rank-badge rank-1">1着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">田山 55.0</div>
           </td>
@@ -7426,7 +7428,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">サムシングニュー</div><span class="rank-badge rank-3">3着</span>
+              <div class="h-name-txt h-name-long">サムシングニュー</div><span class="rank-badge rank-3">3着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">石神道 54.0</div>
           </td>
@@ -7440,7 +7442,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">アラビアンドリーム</div>
+              <div class="h-name-txt h-name-long">アラビアンドリーム</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">小沢 56.0</div>
           </td>
@@ -7528,7 +7530,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">トータルクラリティ</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">トータルクラリティ</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">高田 60.0</div>
           </td>
@@ -7542,7 +7544,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ヤマニンエンディマ</div>
+              <div class="h-name-txt h-name-long">ヤマニンエンディマ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">大江圭 60.0</div>
           </td>
@@ -7556,7 +7558,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">アスクエピソード</div>
+              <div class="h-name-txt h-name-long">アスクエピソード</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">小野寺 60.0</div>
           </td>
@@ -7570,7 +7572,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ツーエムクロノス</div>
+              <div class="h-name-txt h-name-long">ツーエムクロノス</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">中村 60.0</div>
           </td>
@@ -7644,7 +7646,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">マージナルゲイン</div><span class="rank-badge rank-1">1着</span>
+              <div class="h-name-txt h-name-long">マージナルゲイン</div><span class="rank-badge rank-1">1着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">荻野極 55.0</div>
           </td>
@@ -7658,7 +7660,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ミッキーラビット</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">ミッキーラビット</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">高杉 56.0</div>
           </td>
@@ -7774,7 +7776,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ジェイエルキール</div>
+              <div class="h-name-txt h-name-long">ジェイエルキール</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">小林美 53.0</div>
           </td>
@@ -7802,7 +7804,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">フレミングフラッグ</div>
+              <div class="h-name-txt h-name-long">フレミングフラッグ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">木幡育 55.0</div>
           </td>
@@ -7862,7 +7864,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ララバッカナール</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">ララバッカナール</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">中井 56.0</div>
           </td>
@@ -7890,7 +7892,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ファンシーフリル</div><span class="rank-badge rank-sub">4着</span>
+              <div class="h-name-txt h-name-long">ファンシーフリル</div><span class="rank-badge rank-sub">4着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">石田 53.0</div>
           </td>
@@ -7904,7 +7906,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ディヴァインスカイ</div>
+              <div class="h-name-txt h-name-long">ディヴァインスカイ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">丹内 57.0</div>
           </td>
@@ -7978,7 +7980,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">スウィッチインラヴ</div><span class="rank-badge rank-1">1着</span>
+              <div class="h-name-txt h-name-long">スウィッチインラヴ</div><span class="rank-badge rank-1">1着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">西村淳 55.0</div>
           </td>
@@ -7992,7 +7994,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">マイティキングダム</div><span class="rank-badge rank-sub">5着</span>
+              <div class="h-name-txt h-name-long">マイティキングダム</div><span class="rank-badge rank-sub">5着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">富田 57.0</div>
           </td>
@@ -8034,7 +8036,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">クレセントウイング</div>
+              <div class="h-name-txt h-name-long">クレセントウイング</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">永島 56.0</div>
           </td>
@@ -8094,7 +8096,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ショウグンマサムネ</div><span class="rank-badge rank-sub">4着</span>
+              <div class="h-name-txt h-name-long">ショウグンマサムネ</div><span class="rank-badge rank-sub">4着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">斎藤 56.0</div>
           </td>
@@ -8108,7 +8110,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ワンダフルデイズ</div>
+              <div class="h-name-txt h-name-long">ワンダフルデイズ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">荻野極 56.0</div>
           </td>
@@ -8122,7 +8124,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ダノンミッドナイト</div><span class="rank-badge rank-3">3着</span>
+              <div class="h-name-txt h-name-long">ダノンミッドナイト</div><span class="rank-badge rank-3">3着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">西村淳 56.0</div>
           </td>
@@ -8150,7 +8152,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ボンボンベイビー</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">ボンボンベイビー</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">小沢 56.0</div>
           </td>
@@ -8266,7 +8268,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ホウオウシンデレラ</div>
+              <div class="h-name-txt h-name-long">ホウオウシンデレラ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">丸田 56.0</div>
           </td>
@@ -8326,7 +8328,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ディーズゴールド</div><span class="rank-badge rank-2">2着</span>
+              <div class="h-name-txt h-name-long">ディーズゴールド</div><span class="rank-badge rank-2">2着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">丹内 58.0</div>
           </td>
@@ -8340,7 +8342,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ジェイエルモーダル</div><span class="rank-badge rank-1">1着</span>
+              <div class="h-name-txt h-name-long">ジェイエルモーダル</div><span class="rank-badge rank-1">1着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">丸山 56.0</div>
           </td>
@@ -8382,7 +8384,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">プライベートアイズ</div>
+              <div class="h-name-txt h-name-long">プライベートアイズ</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">西村淳 58.0</div>
           </td>
@@ -8456,7 +8458,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">ウインポセイドン</div><span class="rank-badge rank-sub">4着</span>
+              <div class="h-name-txt h-name-long">ウインポセイドン</div><span class="rank-badge rank-sub">4着</span>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">国分恭 58.0</div>
           </td>
@@ -8470,7 +8472,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">クラシカルカイザー</div>
+              <div class="h-name-txt h-name-long">クラシカルカイザー</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">小林美 56.0</div>
           </td>
@@ -8484,7 +8486,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">シーギリヤロック</div>
+              <div class="h-name-txt h-name-long">シーギリヤロック</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">小沢 56.0</div>
           </td>
@@ -8498,7 +8500,7 @@
           </td>
           <td style="padding: 8px 4px 8px 8px;">
             <div class="h-name-row">
-              <div class="h-name-txt">サトノオラシオン</div>
+              <div class="h-name-txt h-name-long">サトノオラシオン</div>
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">西村淳 58.0</div>
           </td>
