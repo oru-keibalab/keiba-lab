@@ -60,7 +60,7 @@
 
     /* Date Switcher */
     .date-switch { display: flex; gap: 8px; margin: 14px 0 10px; background: #e2e8f0; padding: 4px; border-radius: 12px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
-    .date-btn { flex: 1 0 auto; text-align: center; padding: 9px 8px; font-size: 12px; white-space: nowrap; font-weight: 900; border-radius: 10px; cursor: pointer; transition: all 0.15s; border: none; background: transparent; color: #64748b; }
+    .date-btn { flex: 1 1 0; min-width: 0; text-align: center; padding: 9px 6px; font-size: 11.5px; white-space: nowrap; font-weight: 900; border-radius: 10px; cursor: pointer; transition: all 0.15s; border: none; background: transparent; color: #64748b; }
     .date-btn.active { background: #fff; color: #059669; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
 
     /* Track Filter Buttons */
@@ -97,7 +97,7 @@
       .race-card table th:nth-child(2), .race-card table td:nth-child(2) { width: 26px !important; padding: 6px 2px !important; }
       .race-card table th:nth-child(3), .race-card table td:nth-child(3) { width: 102px !important; padding: 6px 4px !important; }
       .race-card table td:nth-child(4) { font-size: 10.5px !important; line-height: 1.4 !important; padding: 6px 4px !important; }
-      .h-name-txt { font-size: 11.5px; }
+      .h-name-txt { font-size: 10.5px; letter-spacing: -0.02em; }
     }
   </style>
 </head>
@@ -137,7 +137,7 @@
 
     <!-- Date Switcher -->
     <div class="date-switch">
-      <button class="date-btn active" id="btn-sun" onclick="switchDate('sun')">📅 11/29(日) 全24R 公開中</button><button class="date-btn" id="btn-sat" onclick="switchDate('sat')">📅 11/28(土) 結果</button><button class="date-btn" id="btn-mon" onclick="switchDate('mon')">📅 11/23(月・祝) 結果</button>
+      <button class="date-btn active" id="btn-sun" onclick="switchDate('sun')">📅 11/29(日) 公開中</button><button class="date-btn" id="btn-sat" onclick="switchDate('sat')">📅 11/28(土) 結果</button><button class="date-btn" id="btn-mon" onclick="switchDate('mon')">📅 11/23(月) 結果</button>
     </div>
 
     <!-- Track Filter Buttons -->
@@ -174,7 +174,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">2歳未勝利</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">09:30 ダ 1600m 左 16頭 予報 稍 中横風</span>
+          <span style="font-size: 11px; color: #64748b;">ダ 1600m 左 16頭 予報 稍 中横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe;">波乱度: 標準</span>
         </div>
       </div>
@@ -290,7 +290,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">2歳未勝利</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">09:55 芝 1600m 左 C 15頭 予報 良 中横風</span>
+          <span style="font-size: 11px; color: #64748b;">芝 1600m 左 C 15頭 予報 良 中横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe;">波乱度: 標準</span>
         </div>
       </div>
@@ -406,7 +406,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">2歳未勝利</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">10:25 ダ 1400m 左 13頭 予報 稍 中横風</span>
+          <span style="font-size: 11px; color: #64748b;">ダ 1400m 左 13頭 予報 稍 中横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #ecfdf5; color: #059669; border: 1px solid #a7f3d0;">波乱度: やや堅め</span>
         </div>
       </div>
@@ -522,7 +522,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">2歳未勝利</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">10:55 芝 1400m 左 C 18頭 予報 良 中横風</span>
+          <span style="font-size: 11px; color: #64748b;">芝 1400m 左 C 18頭 予報 良 中横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe;">波乱度: 波乱含み</span>
         </div>
       </div>
@@ -638,7 +638,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">2歳新馬</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">11:25 ダ 1600m 左 11頭 予報 稍 中横風</span>
+          <span style="font-size: 11px; color: #64748b;">ダ 1600m 左 11頭 予報 稍 中横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe;">波乱度: 波乱含み</span>
         </div>
       </div>
@@ -754,7 +754,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">2歳新馬</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">12:15 芝 1600m 左 C 11頭 予報 良 中横風</span>
+          <span style="font-size: 11px; color: #64748b;">芝 1600m 左 C 11頭 予報 良 中横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #ecfdf5; color: #059669; border: 1px solid #a7f3d0;">波乱度: やや堅め</span>
         </div>
       </div>
@@ -870,7 +870,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">3歳以上1勝クラス</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">12:45 ダ 1400m 左 16頭 予報 稍 中横風</span>
+          <span style="font-size: 11px; color: #64748b;">ダ 1400m 左 16頭 予報 稍 中横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe;">波乱度: 標準</span>
         </div>
       </div>
@@ -986,7 +986,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">オリエンタル賞</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">13:15 芝 2000m 左 C 13頭 予報 良 中横風</span>
+          <span style="font-size: 11px; color: #64748b;">芝 2000m 左 C 13頭 予報 良 中横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe;">波乱度: 標準</span>
         </div>
       </div>
@@ -1102,7 +1102,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">カトレアS</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">13:50 ダ 1600m 左 16頭 予報 稍 中横風</span>
+          <span style="font-size: 11px; color: #64748b;">ダ 1600m 左 16頭 予報 稍 中横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #ecfdf5; color: #059669; border: 1px solid #a7f3d0;">波乱度: やや堅め</span>
         </div>
       </div>
@@ -1218,7 +1218,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">アプローズ賞</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">14:25 ダ 1400m 左 16頭 予報 稍 中横風</span>
+          <span style="font-size: 11px; color: #64748b;">ダ 1400m 左 16頭 予報 稍 中横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe;">波乱度: 標準</span>
         </div>
       </div>
@@ -1334,7 +1334,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">ウェルカムS</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">15:00 芝 2000m 左 C 13頭 予報 良 中横風</span>
+          <span style="font-size: 11px; color: #64748b;">芝 2000m 左 C 13頭 予報 良 中横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe;">波乱度: 標準</span>
         </div>
       </div>
@@ -1450,7 +1450,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">ジャパンC</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">15:40 芝 2400m 左 C 18頭 予報 良 中横風</span>
+          <span style="font-size: 11px; color: #64748b;">芝 2400m 左 C 18頭 予報 良 中横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe;">波乱度: 波乱含み</span>
         </div>
       </div>
@@ -1535,7 +1535,7 @@
             </div>
             <div style="font-size: 10px; color: #64748b; margin-top: 1px;">ビュイック</div>
           </td>
-          <td style="padding: 8px 8px; font-size: 11px; color: #334155; line-height: 1.4;">【妙味】総合評価3位。単勝4.7倍・1番人気（一部指数データが未計測）。指標が限られるため評価は控えめ。穴目で一考。</td>
+          <td style="padding: 8px 8px; font-size: 11px; color: #334155; line-height: 1.4;">【妙味】総合評価3位。単勝4.7倍・1番人気（一部指数データが未計測）。指数的な材料は限られるが、1番人気は消せない。押さえは外さない。</td>
         </tr>
         
           </tbody>
@@ -1566,7 +1566,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">2歳未勝利</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">09:40 ダ 1800m 右 12頭 予報 稍 弱横風</span>
+          <span style="font-size: 11px; color: #64748b;">ダ 1800m 右 12頭 予報 稍 弱横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #ecfdf5; color: #059669; border: 1px solid #a7f3d0;">波乱度: 本命堅調</span>
         </div>
       </div>
@@ -1682,7 +1682,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">2歳未勝利</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">10:10 芝 1800m 右 外 C 10頭 予報 良 弱横風</span>
+          <span style="font-size: 11px; color: #64748b;">芝 1800m 右 外 C 10頭 予報 良 弱横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #ecfdf5; color: #059669; border: 1px solid #a7f3d0;">波乱度: やや堅め</span>
         </div>
       </div>
@@ -1798,7 +1798,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">2歳新馬</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">10:40 芝 1200m 右 C 13頭 予報 良 中横風</span>
+          <span style="font-size: 11px; color: #64748b;">芝 1200m 右 C 13頭 予報 良 中横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe;">波乱度: 標準</span>
         </div>
       </div>
@@ -1914,7 +1914,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">3歳以上1勝クラス</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">11:10 ダ 1400m 右 14頭 予報 稍 中横風</span>
+          <span style="font-size: 11px; color: #64748b;">ダ 1400m 右 14頭 予報 稍 中横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #ecfdf5; color: #059669; border: 1px solid #a7f3d0;">波乱度: やや堅め</span>
         </div>
       </div>
@@ -2030,7 +2030,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">3歳以上障害未勝利</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">11:40 障 2910m 芝 ダート 9頭 予報 良 中横風</span>
+          <span style="font-size: 11px; color: #64748b;">障 2910m 芝 ダート 9頭 予報 良 中横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe;">波乱度: 波乱含み</span>
         </div>
       </div>
@@ -2146,7 +2146,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">2歳新馬</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">12:30 芝 2000m 右 C 14頭 予報 良 中横風</span>
+          <span style="font-size: 11px; color: #64748b;">芝 2000m 右 C 14頭 予報 良 中横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #ecfdf5; color: #059669; border: 1px solid #a7f3d0;">波乱度: やや堅め</span>
         </div>
       </div>
@@ -2262,7 +2262,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">3歳以上1勝クラス</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">13:00 ダ 1800m 右 15頭 予報 稍 中横風</span>
+          <span style="font-size: 11px; color: #64748b;">ダ 1800m 右 15頭 予報 稍 中横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe;">波乱度: 波乱含み</span>
         </div>
       </div>
@@ -2378,7 +2378,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">3歳以上2勝クラス</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">13:30 芝 2200m 右 外 C 13頭 予報 良 中横風</span>
+          <span style="font-size: 11px; color: #64748b;">芝 2200m 右 外 C 13頭 予報 良 中横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe;">波乱度: 標準</span>
         </div>
       </div>
@@ -2494,7 +2494,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">白菊賞</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">14:05 芝 1600m 右 C 8頭 予報 良 中横風</span>
+          <span style="font-size: 11px; color: #64748b;">芝 1600m 右 C 8頭 予報 良 中横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe;">波乱度: 標準</span>
         </div>
       </div>
@@ -2610,7 +2610,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">花園S</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">14:40 ダ 1800m 右 13頭 予報 稍 弱横風</span>
+          <span style="font-size: 11px; color: #64748b;">ダ 1800m 右 13頭 予報 稍 弱横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe;">波乱度: 標準</span>
         </div>
       </div>
@@ -2726,7 +2726,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">オータムリーフS</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">15:15 ダ 1400m 右 12頭 予報 稍 弱横風</span>
+          <span style="font-size: 11px; color: #64748b;">ダ 1400m 右 12頭 予報 稍 弱横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe;">波乱度: 波乱含み</span>
         </div>
       </div>
@@ -2842,7 +2842,7 @@
           <span style="font-size: 13px; font-weight: 900; color: #0f172a;">京阪杯</span>
         </div>
         <div style="display: flex; align-items: center; gap: 6px;">
-          <span style="font-size: 11px; color: #64748b;">16:15 芝 1200m 右 C 18頭 予報 良 弱横風</span>
+          <span style="font-size: 11px; color: #64748b;">芝 1200m 右 C 17頭 予報 良 弱横風</span>
           <span style="font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe;">波乱度: 標準</span>
         </div>
       </div>
