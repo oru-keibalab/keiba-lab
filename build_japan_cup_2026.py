@@ -79,6 +79,9 @@ BODY = '''<!DOCTYPE html>
   <meta name="keywords" content="ジャパンカップ2026,ジャパンC予想,確定枠順,東京芝2400m,過去10年傾向,おるの重賞予想ラボ">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://keibayosou-lab.com/japan-cup-2026.html">
+  <!-- ファビコン / Apple タッチアイコン -->
+  <link rel="icon" type="image/png" href="profile.png">
+  <link rel="apple-touch-icon" href="profile.png">
 
   <!-- Open Graph / OGP -->
   <meta property="og:type" content="article">
