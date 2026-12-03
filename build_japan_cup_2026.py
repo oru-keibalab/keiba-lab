@@ -78,22 +78,22 @@ BODY = '''<!DOCTYPE html>
   <meta name="description" content="{desc}">
   <meta name="keywords" content="ジャパンカップ2026,ジャパンC予想,確定枠順,東京芝2400m,過去10年傾向,おるの重賞予想ラボ">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://oru-keibalab.github.io/keiba-lab/japan-cup-2026.html">
+  <link rel="canonical" href="https://keibayosou-lab.com/japan-cup-2026.html">
 
   <!-- Open Graph / OGP -->
   <meta property="og:type" content="article">
-  <meta property="og:url" content="https://oru-keibalab.github.io/keiba-lab/japan-cup-2026.html">
+  <meta property="og:url" content="https://keibayosou-lab.com/japan-cup-2026.html">
   <meta property="og:site_name" content="おるの重賞予想ラボ">
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{desc}">
-  <meta property="og:image" content="https://oru-keibalab.github.io/keiba-lab/profile.png">
+  <meta property="og:image" content="https://keibayosou-lab.com/profile.png">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:site" content="@keiba114ne">
   <meta name="twitter:title" content="{title}">
   <meta name="twitter:description" content="{desc}">
-  <meta name="twitter:image" content="https://oru-keibalab.github.io/keiba-lab/profile.png">
+  <meta name="twitter:image" content="https://keibayosou-lab.com/profile.png">
 
   <!-- 構造化データ (JSON-LD) -->
   <script type="application/ld+json">
@@ -101,7 +101,7 @@ BODY = '''<!DOCTYPE html>
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     "headline": "{title}",
-    "image": "https://oru-keibalab.github.io/keiba-lab/profile.png",
+    "image": "https://keibayosou-lab.com/profile.png",
     "datePublished": "2026-11-26T15:00:00+09:00",
     "dateModified": "2026-11-26T15:00:00+09:00",
     "author": {{
@@ -112,7 +112,7 @@ BODY = '''<!DOCTYPE html>
     "publisher": {{
       "@type": "Organization",
       "name": "おるの重賞予想ラボ",
-      "url": "https://oru-keibalab.github.io/keiba-lab/"
+      "url": "https://keibayosou-lab.com/"
     }},
     "description": "{desc}"
   }}
