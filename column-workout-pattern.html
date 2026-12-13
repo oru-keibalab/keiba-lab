@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>【調教データ検証】走る追い切りと過剰評価の見分け | おるの重賞予想ラボ</title>
+  <meta name="description" content="JRA重賞639レース・50,370本の追い切りを、21日間の本数・間隔・最終と1週前の脚色・終い1Fで集計。本数5本以上は複勝率23.8%、脚色は「1週前強め＋最終軽め」が23.0%など、実際に差が出た条件を解説します。">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="sVI1GOg4cQMqHlO1eDTc6qngZ6FfMN494CDo5JnYznw">
+  <link rel="canonical" href="https://keibayosou-lab.com/column-workout-pattern.html">
+  <link rel="icon" type="image/png" href="profile.png">
+  <link rel="apple-touch-icon" href="profile.png">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://keibayosou-lab.com/column-workout-pattern.html">
+  <meta property="og:site_name" content="おるの重賞予想ラボ">
+  <meta property="og:title" content="【調教データ検証】走る追い切りと過剰評価の見分け | おるの重賞予想ラボ">
+  <meta property="og:description" content="JRA重賞639レース・50,370本の追い切りを、21日間の本数・間隔・最終と1週前の脚色・終い1Fで集計。本数5本以上は複勝率23.8%、脚色は「1週前強め＋最終軽め」が23.0%など、実際に差が出た条件を解説します。">
+  <meta property="og:image" content="https://keibayosou-lab.com/profile.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@keiba114ne">
+  <meta name="twitter:title" content="【調教データ検証】走る追い切りと過剰評価の見分け | おるの重賞予想ラボ">
+  <meta name="twitter:description" content="JRA重賞639レース・50,370本の追い切りを、21日間の本数・間隔・最終と1週前の脚色・終い1Fで集計。本数5本以上は複勝率23.8%、脚色は「1週前強め＋最終軽め」が23.0%など、実際に差が出た条件を解説します。">
+  <meta name="twitter:image" content="https://keibayosou-lab.com/profile.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "【調教データ検証】走る追い切りと過剰評価の見分け",
+    "description": "JRA重賞639レース・50,370本の追い切りを、21日間の本数・間隔・最終と1週前の脚色・終い1Fで集計。本数5本以上は複勝率23.8%、脚色は「1週前強め＋最終軽め」が23.0%など、実際に差が出た条件を解説します。",
+    "url": "https://keibayosou-lab.com/column-workout-pattern.html",
+    "datePublished": "2026-12-13",
+    "dateModified": "2026-12-13",
+    "author": { "@type": "Person", "name": "おる", "url": "https://x.com/keiba114ne" },
+    "publisher": { "@type": "Person", "name": "おる", "url": "https://keibayosou-lab.com/" },
+    "isPartOf": { "@type": "WebSite", "name": "おるの重賞予想ラボ", "url": "https://keibayosou-lab.com/" }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-main: #f8fafc;
+      --bg-card: #ffffff;
+      --border-color: #e2e8f0;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --accent: #059669;
+      --accent-dim: #ecfdf5;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body { background-color: var(--bg-main); color: var(--text-main); font-family: 'Noto Sans JP', sans-serif; line-height: 1.95; padding-bottom: 40px; }
+    a { color: #1d4ed8; }
+    header { background: linear-gradient(180deg, rgba(4, 36, 25, 0.52) 0%, rgba(4, 36, 25, 0.72) 100%), url('header-banner.jpg') center 50% / cover no-repeat; color: #fff; padding: 20px 0 16px; box-shadow: 0 4px 12px rgba(4, 120, 87, 0.2); text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85), 0 0 10px rgba(0, 0, 0, 0.45); }
+    .header-inner { max-width: 680px; margin: 0 auto; padding: 0 16px; display: flex; justify-content: center; }
+    .brand-wrap { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
+    .brand-avatar { width: 46px; height: 46px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.2); object-fit: cover; background: #fff; }
+    .brand-title { font-size: 20px; font-weight: 900; letter-spacing: -0.5px; line-height: 1.3; display: block; }
+    .brand-sub { font-family: 'Montserrat', sans-serif; font-size: 9.5px; font-weight: 700; color: rgba(255,255,255,0.75); letter-spacing: 1.4px; display: block; margin-top: 2px; }
+    .cross-bar { background: #0f172a; padding: 9px 16px; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+    .cross-btn { display: inline-flex; align-items: center; gap: 6px; padding: 5px 14px; border-radius: 20px; font-size: 11.5px; font-weight: 700; text-decoration: none; background: #f59e0b; color: #0f172a; }
+    .cross-btn.x { background: #1e293b; color: #fff; border: 1px solid #334155; }
+    .site-nav { max-width: 680px; margin: 0 auto; padding: 10px 16px 0; display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: center; }
+    .site-nav a { font-size: 11.5px; font-weight: 700; color: #334155; text-decoration: none; padding: 2px 2px 3px; border-bottom: 2px solid transparent; }
+    .site-nav a.on { color: var(--accent); border-bottom-color: var(--accent); }
+    .breadcrumb { max-width: 680px; margin: 10px auto 0; padding: 0 16px; font-size: 11px; color: var(--text-muted); }
+    .breadcrumb a { color: var(--text-muted); text-decoration: none; }
+    main.wrap { max-width: 680px; margin: 0 auto; padding: 0 16px; }
+    .card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 14px; padding: 24px 20px 28px; margin: 14px 0 0; box-shadow: 0 2px 8px rgba(15,23,42,0.04); }
+    .page-kicker { display: inline-block; background: var(--accent-dim); color: var(--accent); font-size: 10.5px; font-weight: 800; letter-spacing: 0.08em; padding: 2px 10px; border-radius: 20px; margin-bottom: 10px; }
+    h1 { font-size: 21px; font-weight: 900; letter-spacing: -0.4px; line-height: 1.5; margin-bottom: 8px; }
+    .meta { font-size: 11px; color: var(--text-muted); margin-bottom: 16px; }
+    .lead { font-size: 13.5px; color: #334155; margin-bottom: 10px; }
+    h2 { font-size: 15.5px; font-weight: 900; color: var(--text-main); margin: 30px 0 10px; padding-left: 10px; border-left: 4px solid var(--accent); line-height: 1.6; }
+    h3 { font-size: 13.5px; font-weight: 900; margin: 20px 0 6px; color: #065f46; }
+    p, li { font-size: 13.5px; color: #1e293b; }
+    p + p { margin-top: 10px; }
+    ul, ol { margin: 8px 0 0 1.3em; }
+    li { margin-bottom: 6px; }
+    strong { font-weight: 900; }
+    .toc { background: #f8fafc; border: 1px solid var(--border-color); border-radius: 10px; padding: 12px 16px; margin: 14px 0 6px; }
+    .toc p { font-size: 11.5px; font-weight: 800; color: var(--text-muted); margin-bottom: 4px; }
+    .toc ol { margin: 0 0 0 1.2em; }
+    .toc li { font-size: 12px; margin-bottom: 2px; }
+    .toc a { color: #1d4ed8; text-decoration: none; }
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 10px 0 6px; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; min-width: 460px; }
+    caption { caption-side: top; text-align: left; font-size: 11.5px; font-weight: 800; color: var(--text-muted); padding: 0 0 6px; }
+    th, td { padding: 8px 9px; border-bottom: 1px solid var(--border-color); text-align: left; white-space: nowrap; }
+    th { background: #f1f5f9; color: #334155; font-weight: 800; font-size: 11.5px; }
+    td.n { text-align: right; }
+    tr.plus td { background: #f0fdf4; }
+    tr.minus td { background: #fef2f2; }
+    .tbody-note { font-size: 11px; color: var(--text-muted); margin-top: 4px; line-height: 1.7; }
+    .note { background: #f8fafc; border: 1px solid var(--border-color); border-radius: 10px; padding: 12px 14px; margin-top: 12px; font-size: 12.5px; color: #334155; }
+    .point { background: var(--accent-dim); border-left: 4px solid var(--accent); border-radius: 0 10px 10px 0; padding: 12px 16px; margin: 14px 0; }
+    .point p { font-size: 13px; }
+    .point .pt-title { font-size: 11.5px; font-weight: 900; color: var(--accent); letter-spacing: 0.04em; margin-bottom: 3px; }
+    .cols-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 12px; }
+    .col-card { display: block; background: #fff; border: 1px solid var(--border-color); border-radius: 12px; padding: 16px 16px 18px; text-decoration: none; color: inherit; box-shadow: 0 2px 6px rgba(15,23,42,0.04); }
+    .col-card:hover { border-color: var(--accent); }
+    .col-num { font-family: 'Montserrat', sans-serif; font-size: 10.5px; font-weight: 800; color: var(--accent); letter-spacing: 0.1em; }
+    .col-title { display: block; font-size: 14px; font-weight: 900; line-height: 1.6; margin: 3px 0 6px; color: var(--text-main); }
+    .col-desc { display: block; font-size: 12px; color: #475569; line-height: 1.8; }
+    .col-meta { display: block; margin-top: 8px; font-size: 10.5px; font-weight: 700; color: var(--text-muted); }
+    .pager { display: flex; justify-content: space-between; gap: 10px; margin: 26px 0 0; flex-wrap: wrap; }
+    .pager a { flex: 1 1 45%; display: block; background: #0f172a; color: #fff; text-decoration: none; border-radius: 10px; padding: 10px 14px; font-size: 12px; font-weight: 700; line-height: 1.6; }
+    .pager a.ghost { background: #e2e8f0; color: #0f172a; }
+    .back { text-align: center; margin: 22px 0 0; }
+    .back a { display: inline-block; background: #0f172a; color: #fff; padding: 9px 22px; border-radius: 22px; font-size: 12.5px; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgba(15,23,42,0.2); }
+    footer { max-width: 680px; margin: 30px auto 0; padding: 20px 16px 0; border-top: 1px solid var(--border-color); text-align: center; font-size: 11px; color: var(--text-muted); }
+    .footer-nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 16px; margin-bottom: 8px; }
+    .footer-nav a { color: #1d4ed8; font-weight: 700; text-decoration: none; font-size: 11.5px; }
+    .footer-copy { font-size: 10.5px; color: #94a3b8; line-height: 1.8; }
+    @media (min-width: 560px) {
+      .cols-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3397945120006389" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="brand-wrap">
+        <img src="profile.png" alt="おるの重賞予想ラボ" class="brand-avatar">
+        <div>
+          <span class="brand-title">おるの重賞予想ラボ</span>
+          <span class="brand-sub">HUMAN × AI HYBRID RACING LAB</span>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <!-- 相互リンク -->
+  <div class="cross-bar">
+    <a href="https://local.keibayosou-lab.com/" class="cross-btn" target="_blank" rel="noopener">🌙 地方競馬ナビ（平日毎日更新中） →</a>
+    <a href="https://x.com/keiba114ne" class="cross-btn x" target="_blank" rel="noopener">𝕏 @keiba114ne をフォロー</a>
+  </div>
+
+  <!-- サイト内ナビ -->
+  <nav class="site-nav">
+    <a href="index.html">トップ</a>
+    <a href="jra.html">全レースAI予想</a>
+    <a href="columns.html" class="on">データ検証コラム</a>
+    <a href="about.html">運営者情報</a>
+    <a href="privacy.html">プライバシーポリシー</a>
+    <a href="contact.html">お問い合わせ</a>
+  </nav>
+
+  <div class="breadcrumb"><a href="index.html">トップ</a> ／ <a href="columns.html">データ検証コラム</a> ／ 走る追い切りの見分け方</div>
+
+  <main class="wrap">
+    <article class="card">
+      <span class="page-kicker">DATA VERIFICATION COLUMN 03</span>
+      <h1>【調教データ検証】本当に走る「勝負調教」と、過剰人気になりやすい危険な調教評価</h1>
+      <p class="meta">公開：2026年12月13日／対象データ：JRA重賞639レース・追い切り50,370本（2022〜2026年）</p>
+      <p class="lead">「今週は追い切りが動いた」「坂路で好時計が出た」。調教の話は毎週のように聞こえてきますが、その情報は本当に結果へつながっているのでしょうか。重賞639レース・5万本の追い切りを集計すると、効く条件と、効かないのに信じられている条件がはっきり分かれました。</p>
+
+      <div class="toc">
+        <p>この記事の内容</p>
+        <ol>
+          <li><a href="#s1">調教は「動いた／動かない」では読めない</a></li>
+          <li><a href="#s2">検証の設計</a></li>
+          <li><a href="#s3">21日間の本数と、レース間隔</a></li>
+          <li><a href="#s4">条件を3つに絞ってみる</a></li>
+          <li><a href="#s5">ただし人気帯の中では差が消える</a></li>
+          <li><a href="#s6">1週前と最終の「脚色」の組み合わせ</a></li>
+          <li><a href="#s7">最終追い切りの時計はどこまで信じられるか</a></li>
+          <li><a href="#s8">なぜ人気帯の中で差が消えるのか</a></li>
+          <li><a href="#s9">実戦での見方</a></li>
+          <li><a href="#s10">この検証の限界</a></li>
+        </ol>
+      </div>
+
+      <h2 id="s1">1. 調教は「動いた／動かない」では読めない</h2>
+      <p>調教の評価は、しばしば「動きが良かった」「いまひとつ」という二択で語られます。しかし実際の追い切りには、コース（坂路かウッドか）、時計の水準、終い1Fの伸び、併せ馬の相手と着差、そして手綱を握った騎手の脚色（一杯か、馬なりか）といった複数の要素があります。これらをまとめて「良い／悪い」と判定してしまうと、情報の大半が失われます。</p>
+      <p>さらに厄介なのは、調教の評価がメディアを通じて広く共有されることです。良い評価が出た馬は人気を集め、オッズが下がります。つまり「調教評価が高い＝人気になる」という関係が生まれ、評価そのものの価値がオッズに吸収されてしまうのです。この検証の出発点は、そこでした。</p>
+
+      <h2 id="s2">2. 検証の設計</h2>
+      <p>対象は2022年から2026年までのJRA重賞639レースです。出走馬の追い切り記録50,370本を集め、着順のある9,538走について集計しました。年ごとの本数は1万本前後で安定しており、解析できなかった記録は0本です。</p>
+      <p>評価は「その馬の全追い切り」ではなく、次の2本に絞りました。レース7〜13日前の最後の時計付き追い切り（1週前）と、レース6日前以内の最後の時計付き追い切り（最終）です。時計のない発馬練習や軽め表示だけの記録は、本数にも選定にも数えていません。1週前と最終のどちらかが無い馬は「なし」として扱い、別の追い切りで埋めることはしていません。</p>
+
+      <h2 id="s3">3. 21日間の本数と、レース間隔</h2>
+      <p>まず単純に、レース前21日間に時計付きの追い切りを何本やったかで分けました。</p>
+      <div class="table-wrap">
+        <table>
+          <caption>表1：21日間の追い切り本数と複勝率（9,538走）</caption>
+          <thead><tr><th>追い切りの本数</th><th class="n">走数</th><th class="n">複勝率</th></tr></thead>
+          <tbody>
+            <tr class="minus"><td>0〜2本</td><td class="n">1,359</td><td class="n">12.7%</td></tr>
+            <tr><td>3〜4本</td><td class="n">3,144</td><td class="n">17.2%</td></tr>
+            <tr class="plus"><td>5本以上</td><td class="n">5,035</td><td class="n">23.8%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>本数が多いほど複勝率は上がり、0〜2本と5本以上では11ポイントの差が付きます。ただしこれは「強い厩舎の馬ほど追い切り本数が多い」という別の要素が混ざっている可能性があります。そこで、レース間隔を分けて確認しました。</p>
+      <p>すると、21日間5本以上の優位は主に「中5週以上（前走から36日以上）」と「休み明け（70日以上）」で効いており、5本以上が24.3〜24.6%、0〜2本が12.5〜13.0%と差が大きいことが分かりました。一方、中3〜4週では15.7%から18.1%へ差が縮み、中2週以内では本数による差がほとんどありません。間隔が短ければ21日間に多く追えないのが当然で、本数の多寡が実力を示す指標にならないからです。</p>
+      <p>実務的には、間隔が空いた馬（中5週以上・休み明け）の本数を必ず確認し、4本以下なら仕上がりを割り引く材料にする、という使い方が現実的です。</p>
+
+      <h2 id="s4">4. 条件を3つに絞ってみる</h2>
+      <p>本数だけでは不十分なので、次の3条件を満たす数を数える方式にしました。基準タイムは坂路4F58.0秒以内、ウッド6F90.0秒以内です。</p>
+      <ol>
+        <li>レース前21日間に、基準タイムを切る追い切りが3本以上ある</li>
+        <li>1週前追い切りの終い1Fが、全体の速い側40%以内（目安：坂路12.6秒以内、ウッド11.6秒以内）</li>
+        <li>最終追い切りの終い1Fも同じ基準を満たす</li>
+      </ol>
+      <div class="table-wrap">
+        <table>
+          <caption>表2：3条件の達成数と複勝率（9,538走）</caption>
+          <thead><tr><th>達成数</th><th class="n">走数</th><th class="n">複勝率</th></tr></thead>
+          <tbody>
+            <tr class="minus"><td>0</td><td class="n">1,117</td><td class="n">12.6%</td></tr>
+            <tr><td>1</td><td class="n">2,871</td><td class="n">16.9%</td></tr>
+            <tr class="plus"><td>2</td><td class="n">3,545</td><td class="n">21.7%</td></tr>
+            <tr class="plus"><td>3</td><td class="n">2,005</td><td class="n">25.8%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>0から3へきれいに階段状に上がり、勾配は13.2ポイントです。条件を満たす数が増えるほど走る、という素直な結果になりました。なお、厩舎ごとの癖（この厩舎は坂路で一杯に追う、など）を加味した「厩舎別版」も試しましたが、14.6%から24.2%で勾配+9.6ポイントと、一律の条件のほうが優秀でした。年をまたいだ再現性も弱く（相関係数0.15）、厩舎の型は翌年の判断材料にはしにくいという結果です。</p>
+
+      <h2 id="s5">5. ただし人気帯の中では差が消える</h2>
+      <p>ここがこの検証で最も重要な発見です。全体では13.2ポイントの差がある3条件ですが、人気帯を固定すると、差はほとんど消えます。</p>
+      <div class="table-wrap">
+        <table>
+          <caption>表3：人気帯別の複勝率（3条件の達成数別）</caption>
+          <thead><tr><th>人気帯</th><th class="n">達成0〜1</th><th class="n">達成2</th><th class="n">達成3</th></tr></thead>
+          <tbody>
+            <tr><td>1〜3番人気</td><td class="n">48.1%（511走）</td><td class="n">45.4%（830走）</td><td class="n">48.4%（568走）</td></tr>
+            <tr class="plus"><td>4〜6番人気</td><td class="n">24.5%（674走）</td><td class="n">26.0%（770走）</td><td class="n">29.7%（461走）</td></tr>
+            <tr><td>7番人気以下</td><td class="n">7.7%（2,803走）</td><td class="n">10.0%（1,945走）</td><td class="n">10.8%（976走）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>1〜3番人気では48.1%・45.4%・48.4%で、勾配がまったくありません。4〜6番人気では達成3の29.7%だけが上振れし、7番人気以下では7.7%から10.8%へ弱い勾配があるだけです。つまり、全体で見えた13.2ポイントの差の大部分は「人気の高さ」で説明できてしまう、ということです。</p>
+      <p>この結果から導かれる運用は明確です。3条件は「軸を選ぶ道具」ではなく「人気薄を押し上げる道具」として使う。人気馬を達成0だからと機械的に切ることも、達成3だからと軸に格上げすることもしない。これがデータに沿った使い方です。</p>
+      <div class="point">
+        <p class="pt-title">POINT</p>
+        <p>調教データの価値は「人気薄の中から、走る可能性が高い馬を拾う」ところにある。人気馬の評価を動かす材料としては、オッズにすでに織り込まれているぶん、ほとんど機能しません。</p>
+      </div>
+
+      <h2 id="s6">6. 1週前と最終の「脚色」の組み合わせ</h2>
+      <p>次に、手綱を握った騎手の脚色に注目しました。時計ではなく、追われ方で判定します。「一杯」「強め」「仕掛け」などの強め系と、「馬なり」の軽め系の2つに分け、1週前と最終の組み合わせで4分類しました。両方が判定できた8,877走の集計です。</p>
+      <div class="table-wrap">
+        <table>
+          <caption>表4：1週前×最終の脚色4分類（8,877走）</caption>
+          <thead><tr><th>組み合わせ</th><th class="n">走数</th><th class="n">複勝率</th><th class="n">勝率</th></tr></thead>
+          <tbody>
+            <tr class="plus"><td>1週前が強め＋最終が軽め</td><td class="n">1,654</td><td class="n">23.0%</td><td class="n">8.5%</td></tr>
+            <tr class="plus"><td>両方とも軽め</td><td class="n">3,866</td><td class="n">22.1%</td><td class="n">7.8%</td></tr>
+            <tr><td>1週前が軽め＋最終が強め</td><td class="n">2,168</td><td class="n">18.6%</td><td class="n">5.4%</td></tr>
+            <tr class="minus"><td>両方とも強め</td><td class="n">1,189</td><td class="n">16.8%</td><td class="n">5.1%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>最も良いのは「1週前にしっかり追って、最終は軽め」の23.0%でした。1週前にある程度負荷をかけて仕上げ、最終は馬の状態を確認する程度に留める、という調教のセオリーと一致します。逆に最も悪いのが「両方とも強め」の16.8%です。最終週まで強く追うと、レース当日に疲れが残る可能性があるということでしょう。この「両方強めが最下位」は5年間のすべての年で再現しており、単年の偶然ではありません。</p>
+      <p>ただし、1〜3番人気の馬で「両方強め」を割り引く効果は、5年合計で42.6%対47.5%とわずかです。2022年は逆転しており、年によって効き方が変わります。人気馬については「危険信号」として意識する程度に留め、機械的に切らないほうが安全です。</p>
+
+      <h2 id="s7">7. 最終追い切りの時計はどこまで信じられるか</h2>
+      <p>最終追い切り単体では、終い1Fの速さに一定の優位があります。坂路で11.9秒以内の馬は複勝率29.8%（389走）、ウッドで11.4秒以内の馬は26.0%（1,267走）でした。ただしこれは「最終だけで判断する」のではなく、1週前と組み合わせて初めて意味を持ちます。最終が軽めでも1週前にしっかり追っていれば順調、1週前も軽ければ追い切れていない可能性がある、という読み方です。</p>
+      <p>別に約4.9万走を集計した分析でも、終い1Fの時計は全体時計よりも結果と結びついていました。関西の坂路コースで終い1Fが11.5〜11.9秒だった馬は複勝率33.6%（425走）、12.5〜12.9秒だった馬は21.6%（1,987走）です。全体時計（4Fや5F）の速さだけを見ていると、この差を取り逃します。</p>
+
+      <h2 id="s8">8. なぜ人気帯の中で差が消えるのか</h2>
+      <p>理由はシンプルです。調教の情報は公開されており、多くの人が見ています。良い追い切りをした馬は新聞やニュースで取り上げられ、人気が上がり、オッズが下がる。つまり「調教が良い」という事実は、すでにオッズに反映されているのです。だから人気帯を固定すると差が消えます。</p>
+      <p>一方で、人気薄の中には「調教は良いのに、他の理由で人気がない馬」が残ります。前走の大敗、距離不安、騎手の乗り替わり、枠順、といったマイナス材料で人気を落としているケースです。こうした馬は、調教の情報がオッズに織り込まれていません。だからこそ、人気薄の中では調教データが効きます。</p>
+      <p>同じ理屈で、厩舎の「勝負調教」パターンも、広く知られているものは効果が薄くなります。有名な厩舎の有名なパターンは、すでに市場が知っているからです。効くのは、まだ市場が気づいていない、あるいは評価しきれていない情報です。</p>
+
+      <h2 id="s9">9. 実戦での見方</h2>
+      <ol>
+        <li>まず21日間の本数を確認する。間隔が空いた馬（中5週以上・休み明け）で4本以下なら、仕上がりを割り引く。</li>
+        <li>1週前と最終の脚色を見る。「1週前強め＋最終軽め」を最も高く評価し、「両方強め」は割り引く。</li>
+        <li>最終追い切りの終い1Fを確認する。坂路12秒前後、ウッド11秒台前半が一つの目安。</li>
+        <li>これらの条件は、人気薄の押し上げにだけ使う。人気馬の評価を動かさない。</li>
+        <li>調教の良さがすでに人気に反映されているかどうかを、必ずオッズと照らし合わせる。</li>
+      </ol>
+
+      <h2 id="s10">10. この検証の限界</h2>
+      <p>この検証はJRA重賞639レースに限られます。平場や新馬、地方競馬に同じ係数をそのまま当てはめることはできません。特に地方競馬は、追い切りの記録形式が異なり、1週前の終い1Fや21日間の本数が取得できないことも多いため、別の基準で再検証する必要があります。</p>
+      <p>また、脚色の判定は記録の表記に依存します。表記の揺れや判定不能な記録は、強め・軽めのどちらにも入れずに除外しました。除外が多いほどサンプルは小さくなり、数字のぶれは大きくなります。基準タイム（坂路4F58.0秒、ウッド6F90.0秒、終い1Fの40%点）も、母集団が変われば取り直す必要があります。</p>
+      <p>そして最も重要な限界は、第5節で見たとおり「人気帯の中では効果がほぼない」ことです。調教データを過大評価して軸選びに使うと、期待したほどの効果は得られません。補助材料として、人気薄の押し上げに限定して使うのが正しい付き合い方です。</p>
+
+      <h2>まとめ</h2>
+      <p>5万本の追い切りを集計して分かったのは、調教は「走る／走らない」の二択ではなく、「本数・間隔・脚色・終い1F」の組み合わせで読むものだということでした。そして、その情報の価値は人気薄の中でこそ発揮されます。</p>
+      <p>今週の出走表を見るとき、まずは1週前と最終の脚色、そして終い1Fの時計を確認してみてください。人気馬の欄ではなく、人気薄の欄から探すのが、このデータの正しい使い方です。</p>
+
+      <div class="note">
+        本記事の数値は、2022〜2026年のJRA重賞639レース・追い切り50,370本の集計です。統計的な傾向を示すものであり、個々のレースの結果や的中を保証するものではありません。馬券の購入は20歳になってから、ご自身の判断でお楽しみください。
+      </div>
+
+      <div class="pager">
+        <a href="column-class-strategy.html" class="ghost">← 前のコラム：クラス別の見方と見送り基準</a>
+        <a href="column-bloodline-baba.html">次のコラム：馬場×血統の読み方 →</a>
+      </div>
+    </article>
+
+  </main>
+
+  <footer>
+    <nav class="footer-nav">
+      <a href="index.html">トップ</a>
+      <a href="jra.html">全レースAI予想</a>
+      <a href="columns.html">データ検証コラム</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="about.html">運営者情報</a>
+      <a href="contact.html">お問い合わせ</a>
+    </nav>
+    <p class="footer-copy">&copy; 2026 おるの重賞予想ラボ All Rights Reserved.<br>
+    掲載するデータは過去のレース結果を集計した統計的な記録です。的中や利益を保証するものではありません。<br>
+    馬券の購入は20歳になってから。無理のない資金でお楽しみください。</p>
+  </footer>
+
+</body>
+</html>
