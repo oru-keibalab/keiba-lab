@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>【枠順・馬番検証】「内枠有利」は本当か 16,638レースで確かめる | おるの重賞予想ラボ</title>
+  <meta name="description" content="JRA2016〜2020年の平地16,638レースを枠番・頭数別に集計。16頭立ての芝では枠1と枠8の複勝率差は2.4ポイント、9〜13頭立てではほぼ横並び。一方で新潟芝1000mの直線は内枠9.8%対外枠25.9%と5年連続で大差。枠が効く条件を整理します。">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="sVI1GOg4cQMqHlO1eDTc6qngZ6FfMN494CDo5JnYznw">
+  <link rel="canonical" href="https://keibayosou-lab.com/column-gate-bias.html">
+  <link rel="icon" type="image/png" href="profile.png">
+  <link rel="apple-touch-icon" href="profile.png">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://keibayosou-lab.com/column-gate-bias.html">
+  <meta property="og:site_name" content="おるの重賞予想ラボ">
+  <meta property="og:title" content="【枠順・馬番検証】「内枠有利」は本当か 16,638レースで確かめる | おるの重賞予想ラボ">
+  <meta property="og:description" content="JRA2016〜2020年の平地16,638レースを枠番・頭数別に集計。16頭立ての芝では枠1と枠8の複勝率差は2.4ポイント、9〜13頭立てではほぼ横並び。一方で新潟芝1000mの直線は内枠9.8%対外枠25.9%と5年連続で大差。枠が効く条件を整理します。">
+  <meta property="og:image" content="https://keibayosou-lab.com/profile.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@keiba114ne">
+  <meta name="twitter:title" content="【枠順・馬番検証】「内枠有利」は本当か 16,638レースで確かめる | おるの重賞予想ラボ">
+  <meta name="twitter:description" content="JRA2016〜2020年の平地16,638レースを枠番・頭数別に集計。16頭立ての芝では枠1と枠8の複勝率差は2.4ポイント、9〜13頭立てではほぼ横並び。一方で新潟芝1000mの直線は内枠9.8%対外枠25.9%と5年連続で大差。枠が効く条件を整理します。">
+  <meta name="twitter:image" content="https://keibayosou-lab.com/profile.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "【枠順・馬番検証】「内枠有利」は本当か 16,638レースで確かめる",
+    "description": "JRA2016〜2020年の平地16,638レースを枠番・頭数別に集計。16頭立ての芝では枠1と枠8の複勝率差は2.4ポイント、9〜13頭立てではほぼ横並び。一方で新潟芝1000mの直線は内枠9.8%対外枠25.9%と5年連続で大差。枠が効く条件を整理します。",
+    "url": "https://keibayosou-lab.com/column-gate-bias.html",
+    "datePublished": "2026-12-15",
+    "dateModified": "2026-12-15",
+    "author": { "@type": "Person", "name": "おる", "url": "https://x.com/keiba114ne" },
+    "publisher": { "@type": "Person", "name": "おる", "url": "https://keibayosou-lab.com/" },
+    "isPartOf": { "@type": "WebSite", "name": "おるの重賞予想ラボ", "url": "https://keibayosou-lab.com/" }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-main: #f8fafc;
+      --bg-card: #ffffff;
+      --border-color: #e2e8f0;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --accent: #059669;
+      --accent-dim: #ecfdf5;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body { background-color: var(--bg-main); color: var(--text-main); font-family: 'Noto Sans JP', sans-serif; line-height: 1.95; padding-bottom: 40px; }
+    a { color: #1d4ed8; }
+    header { background: linear-gradient(180deg, rgba(4, 36, 25, 0.52) 0%, rgba(4, 36, 25, 0.72) 100%), url('header-banner.jpg') center 50% / cover no-repeat; color: #fff; padding: 20px 0 16px; box-shadow: 0 4px 12px rgba(4, 120, 87, 0.2); text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85), 0 0 10px rgba(0, 0, 0, 0.45); }
+    .header-inner { max-width: 680px; margin: 0 auto; padding: 0 16px; display: flex; justify-content: center; }
+    .brand-wrap { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
+    .brand-avatar { width: 46px; height: 46px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.2); object-fit: cover; background: #fff; }
+    .brand-title { font-size: 20px; font-weight: 900; letter-spacing: -0.5px; line-height: 1.3; display: block; }
+    .brand-sub { font-family: 'Montserrat', sans-serif; font-size: 9.5px; font-weight: 700; color: rgba(255,255,255,0.75); letter-spacing: 1.4px; display: block; margin-top: 2px; }
+    .cross-bar { background: #0f172a; padding: 9px 16px; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+    .cross-btn { display: inline-flex; align-items: center; gap: 6px; padding: 5px 14px; border-radius: 20px; font-size: 11.5px; font-weight: 700; text-decoration: none; background: #f59e0b; color: #0f172a; }
+    .cross-btn.x { background: #1e293b; color: #fff; border: 1px solid #334155; }
+    .site-nav { max-width: 680px; margin: 0 auto; padding: 10px 16px 0; display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: center; }
+    .site-nav a { font-size: 11.5px; font-weight: 700; color: #334155; text-decoration: none; padding: 2px 2px 3px; border-bottom: 2px solid transparent; }
+    .site-nav a.on { color: var(--accent); border-bottom-color: var(--accent); }
+    .breadcrumb { max-width: 680px; margin: 10px auto 0; padding: 0 16px; font-size: 11px; color: var(--text-muted); }
+    .breadcrumb a { color: var(--text-muted); text-decoration: none; }
+    main.wrap { max-width: 680px; margin: 0 auto; padding: 0 16px; }
+    .card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 14px; padding: 24px 20px 28px; margin: 14px 0 0; box-shadow: 0 2px 8px rgba(15,23,42,0.04); }
+    .page-kicker { display: inline-block; background: var(--accent-dim); color: var(--accent); font-size: 10.5px; font-weight: 800; letter-spacing: 0.08em; padding: 2px 10px; border-radius: 20px; margin-bottom: 10px; }
+    h1 { font-size: 21px; font-weight: 900; letter-spacing: -0.4px; line-height: 1.5; margin-bottom: 8px; }
+    .meta { font-size: 11px; color: var(--text-muted); margin-bottom: 16px; }
+    .lead { font-size: 13.5px; color: #334155; margin-bottom: 10px; }
+    h2 { font-size: 15.5px; font-weight: 900; color: var(--text-main); margin: 30px 0 10px; padding-left: 10px; border-left: 4px solid var(--accent); line-height: 1.6; }
+    h3 { font-size: 13.5px; font-weight: 900; margin: 20px 0 6px; color: #065f46; }
+    p, li { font-size: 13.5px; color: #1e293b; }
+    p + p { margin-top: 10px; }
+    ul, ol { margin: 8px 0 0 1.3em; }
+    li { margin-bottom: 6px; }
+    strong { font-weight: 900; }
+    .toc { background: #f8fafc; border: 1px solid var(--border-color); border-radius: 10px; padding: 12px 16px; margin: 14px 0 6px; }
+    .toc p { font-size: 11.5px; font-weight: 800; color: var(--text-muted); margin-bottom: 4px; }
+    .toc ol { margin: 0 0 0 1.2em; }
+    .toc li { font-size: 12px; margin-bottom: 2px; }
+    .toc a { color: #1d4ed8; text-decoration: none; }
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 10px 0 6px; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; min-width: 460px; }
+    caption { caption-side: top; text-align: left; font-size: 11.5px; font-weight: 800; color: var(--text-muted); padding: 0 0 6px; }
+    th, td { padding: 8px 9px; border-bottom: 1px solid var(--border-color); text-align: left; white-space: nowrap; }
+    th.n { text-align: right; }
+    td:first-child, th:first-child { white-space: normal; min-width: 8.5em; }
+    th { background: #f1f5f9; color: #334155; font-weight: 800; font-size: 11.5px; }
+    td.n { text-align: right; }
+    tr.plus td { background: #f0fdf4; }
+    tr.minus td { background: #fef2f2; }
+    .tbody-note { font-size: 11px; color: var(--text-muted); margin-top: 4px; line-height: 1.7; }
+    .note { background: #f8fafc; border: 1px solid var(--border-color); border-radius: 10px; padding: 12px 14px; margin-top: 12px; font-size: 12.5px; color: #334155; }
+    .point { background: var(--accent-dim); border-left: 4px solid var(--accent); border-radius: 0 10px 10px 0; padding: 12px 16px; margin: 14px 0; }
+    .point p { font-size: 13px; }
+    .point .pt-title { font-size: 11.5px; font-weight: 900; color: var(--accent); letter-spacing: 0.04em; margin-bottom: 3px; }
+    .cols-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 12px; }
+    .col-card { display: block; background: #fff; border: 1px solid var(--border-color); border-radius: 12px; padding: 16px 16px 18px; text-decoration: none; color: inherit; box-shadow: 0 2px 6px rgba(15,23,42,0.04); }
+    .col-card:hover { border-color: var(--accent); }
+    .col-num { font-family: 'Montserrat', sans-serif; font-size: 10.5px; font-weight: 800; color: var(--accent); letter-spacing: 0.1em; }
+    .col-title { display: block; font-size: 14px; font-weight: 900; line-height: 1.6; margin: 3px 0 6px; color: var(--text-main); }
+    .col-desc { display: block; font-size: 12px; color: #475569; line-height: 1.8; }
+    .col-meta { display: block; margin-top: 8px; font-size: 10.5px; font-weight: 700; color: var(--text-muted); }
+    .pager { display: flex; justify-content: space-between; gap: 10px; margin: 26px 0 0; flex-wrap: wrap; }
+    .pager a { flex: 1 1 45%; display: block; background: #0f172a; color: #fff; text-decoration: none; border-radius: 10px; padding: 10px 14px; font-size: 12px; font-weight: 700; line-height: 1.6; }
+    .pager a.ghost { background: #e2e8f0; color: #0f172a; }
+    .back { text-align: center; margin: 22px 0 0; }
+    .back a { display: inline-block; background: #0f172a; color: #fff; padding: 9px 22px; border-radius: 22px; font-size: 12.5px; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgba(15,23,42,0.2); }
+    footer { max-width: 680px; margin: 30px auto 0; padding: 20px 16px 0; border-top: 1px solid var(--border-color); text-align: center; font-size: 11px; color: var(--text-muted); }
+    .footer-nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 16px; margin-bottom: 8px; }
+    .footer-nav a { color: #1d4ed8; font-weight: 700; text-decoration: none; font-size: 11.5px; }
+    .footer-copy { font-size: 10.5px; color: #94a3b8; line-height: 1.8; }
+    @media (min-width: 560px) {
+      .cols-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3397945120006389" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="brand-wrap">
+        <img src="profile.png" alt="おるの重賞予想ラボ" class="brand-avatar">
+        <div>
+          <span class="brand-title">おるの重賞予想ラボ</span>
+          <span class="brand-sub">HUMAN × AI HYBRID RACING LAB</span>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <!-- 相互リンク -->
+  <div class="cross-bar">
+    <a href="https://local.keibayosou-lab.com/" class="cross-btn" target="_blank" rel="noopener">🌙 地方競馬ナビ（平日毎日更新中） →</a>
+    <a href="https://x.com/keiba114ne" class="cross-btn x" target="_blank" rel="noopener">𝕏 @keiba114ne をフォロー</a>
+  </div>
+
+  <!-- サイト内ナビ -->
+  <nav class="site-nav">
+    <a href="index.html">トップ</a>
+    <a href="jra.html">全レースAI予想</a>
+    <a href="columns.html" class="on">データ検証コラム</a>
+    <a href="about.html">運営者情報</a>
+    <a href="privacy.html">プライバシーポリシー</a>
+    <a href="contact.html">お問い合わせ</a>
+  </nav>
+
+  <div class="breadcrumb"><a href="index.html">トップ</a> ／ <a href="columns.html">データ検証コラム</a> ／ 枠順・馬番の実際</div>
+
+  <main class="wrap">
+    <article class="card">
+      <span class="page-kicker">DATA VERIFICATION COLUMN 06</span>
+      <h1>【枠順・馬番検証】「内枠有利」は本当か 16,638レースで確かめる</h1>
+      <p class="meta">公開：2026年12月15日／対象データ：JRA 2016〜2020年 平地 芝・ダート 16,638レース・235,981出走</p>
+      <p class="lead">「このコースは内枠が有利」「ダートの短距離は外枠が残る」。枠順について語られる説は、コースごとに正反対のものまであります。では実際、枠番はどのくらい結果に影響しているのか。JRA平地5年分・16,638レースを枠番と頭数で分けて集計すると、全体ではほとんど差が出ない一方、特定のコースでは10ポイントを超える差が5年連続で出ている、という姿が見えてきました。</p>
+
+      <div class="toc">
+        <p>この記事の内容</p>
+        <ol>
+          <li><a href="#s1">枠順の議論がかみ合わない理由</a></li>
+          <li><a href="#s2">枠番はどうやって決まるか</a></li>
+          <li><a href="#s3">検証データの概要</a></li>
+          <li><a href="#s4">全体で見ると差は小さい</a></li>
+          <li><a href="#s5">頭数を揃えると見え方が変わる</a></li>
+          <li><a href="#s6">枠がはっきり効くコース</a></li>
+          <li><a href="#s7">枠と脚質の組み合わせ</a></li>
+          <li><a href="#s8">1番人気と枠の関係</a></li>
+          <li><a href="#s9">馬番そのものに優劣はあるか</a></li>
+          <li><a href="#s10">実戦での使い方とチェックリスト</a></li>
+        </ol>
+      </div>
+
+      <h2 id="s1">1. 枠順の議論がかみ合わない理由</h2>
+      <p>枠順の話がかみ合わないのは、前提が揃っていないからです。ある人は「内枠が有利」と言い、別の人は「外枠のほうが走りやすい」と言う。どちらも間違いではないことが多く、頭数、コース、脚質、そしてその日の馬場で答えが変わります。</p>
+      <p>もうひとつ大きいのは、枠番そのものに能力差はないという当たり前の事実です。枠は出走前に機械的に決まるもので、強い馬が内に入りやすいわけでもありません。枠が結果に影響するのは、「スタートから最初のコーナーまでの距離」「内側の混雑」「外を回らされるロス」といった位置取りのコストを通じてです。したがって、枠の効果を測るときは、頭数と脚質をそろえて比べる必要があります。この記事ではそこを分けて集計しました。</p>
+
+      <h2 id="s2">2. 枠番はどうやって決まるか</h2>
+      <p>枠番は馬番と出走頭数から機械的に決まります。内側の枠から順に1頭ずつ割り当て、頭数が多いときは外側の枠に2頭、3頭と重なっていく仕組みです。実際の出馬表で対応を確認すると、次のようになっています。</p>
+      <div class="table-wrap">
+        <table>
+          <caption>表1：出走頭数ごとの馬番と枠番の対応（例）</caption>
+          <thead><tr><th>出走頭数</th><th>枠の割り当て</th></tr></thead>
+          <tbody>
+            <tr><td>9頭</td><td>1〜7枠が1頭ずつ、8枠に2頭（馬番8・9）</td></tr>
+            <tr><td>14頭</td><td>1〜2枠が1頭ずつ、3〜8枠に2頭ずつ</td></tr>
+            <tr><td>16頭</td><td>1〜8枠に2頭ずつ（馬番1・2が1枠、15・16が8枠）</td></tr>
+            <tr><td>18頭</td><td>1〜6枠が2頭ずつ、7枠・8枠に3頭ずつ</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>ここで押さえておきたいのは、<strong>同じ「1枠」でも頭数によって中身が違う</strong>という点です。16頭立てなら1枠は2頭で、8枠も2頭。条件はほぼ対称です。ところが9頭立てなら1枠は1頭だけ、8枠は2頭。枠の意味そのものが変わってしまいます。枠別の成績を比べるときに頭数をそろえるのは、このためです。</p>
+
+      <h2 id="s3">3. 検証データの概要</h2>
+      <p>対象は2016年から2020年までのJRA平地レース（芝・ダート）16,638レース、235,981出走。1レース平均14.7頭で、16頭立てが最も多く（98,816出走）、次いで15頭立て（28,200出走）、18頭立て（23,886出走）が続きます。枠番は馬番と頭数から上記のルールで付与し、集計はすべて「複勝率」を基本にしました。3着以内に入る確率であれば、1着を取る確率より安定して比較できるためです。</p>
+      <p>なお、新潟芝1000mの直線コースは変則的な条件のため、全体の集計とは別に章を設けて扱っています。</p>
+
+      <h2 id="s4">4. 全体で見ると差は小さい</h2>
+      <p>まずは全レースを枠別に並べます。数字は複勝率です。</p>
+      <div class="table-wrap">
+        <table>
+          <caption>表2：枠別の複勝率（全レース）</caption>
+          <thead><tr><th>枠</th><th class="n">芝 複勝率</th><th class="n">芝 出走数</th><th class="n">ダート 複勝率</th><th class="n">ダート 出走数</th></tr></thead>
+          <tbody>
+            <tr><td>1枠</td><td class="n">22.4%</td><td class="n">11,964</td><td class="n">19.1%</td><td class="n">12,443</td></tr>
+            <tr><td>2枠</td><td class="n">21.9%</td><td class="n">12,548</td><td class="n">19.9%</td><td class="n">13,739</td></tr>
+            <tr><td>3枠</td><td class="n">21.5%</td><td class="n">13,185</td><td class="n">20.1%</td><td class="n">14,542</td></tr>
+            <tr><td>4枠</td><td class="n">22.3%</td><td class="n">13,821</td><td class="n">20.2%</td><td class="n">15,102</td></tr>
+            <tr><td>5枠</td><td class="n">22.3%</td><td class="n">14,494</td><td class="n">20.9%</td><td class="n">15,681</td></tr>
+            <tr><td>6枠</td><td class="n">21.7%</td><td class="n">15,115</td><td class="n">21.4%</td><td class="n">16,033</td></tr>
+            <tr><td>7枠</td><td class="n">21.2%</td><td class="n">16,981</td><td class="n">21.1%</td><td class="n">16,296</td></tr>
+            <tr><td>8枠</td><td class="n">20.8%</td><td class="n">17,605</td><td class="n">21.8%</td><td class="n">16,432</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tbody-note">芝の全体平均は21.7%、ダートは20.6%。</p>
+      <p>芝は1枠22.4%から8枠20.8%へ、なだらかに下がっています。ダートは逆に1枠19.1%から8枠21.8%へ上がる。ただし、この表はそのまま読むと誤解します。出走数を見ると1枠は12,000前後、8枠は17,000前後。少頭数のレースでは内側の枠に1頭しか入らないため、1枠の出走数は必然的に少なくなります。つまり枠別の数字には、頭数の構成が混ざっています。</p>
+      <p>実際、枠別の複勝回収率を16頭立てに限って計算すると、1枠70.5%から3枠76.6%まで、幅は7ポイント未満でした。出走数が1万を超える条件でも、この程度の振れは偶然の範囲に収まります。全体の数字で「内枠が有利」と断定するのは、この段階ではまだ早いということです。</p>
+
+      <h2 id="s5">5. 頭数を揃えると見え方が変わる</h2>
+      <p>頭数を固定して枠別の複勝率を見ると、傾向がはっきりします。</p>
+      <div class="table-wrap">
+        <table>
+          <caption>表3：頭数を固定した枠別の複勝率</caption>
+          <thead><tr><th>条件</th><th class="n">1枠</th><th class="n">2枠</th><th class="n">3枠</th><th class="n">4枠</th><th class="n">5枠</th><th class="n">6枠</th><th class="n">7枠</th><th class="n">8枠</th></tr></thead>
+          <tbody>
+            <tr><td>16頭・芝</td><td class="n">20.2</td><td class="n">18.7</td><td class="n">19.1</td><td class="n">18.6</td><td class="n">18.8</td><td class="n">18.8</td><td class="n">18.0</td><td class="n">17.8</td></tr>
+            <tr><td>16頭・ダート</td><td class="n">18.1</td><td class="n">18.8</td><td class="n">18.6</td><td class="n">18.2</td><td class="n">18.9</td><td class="n">18.9</td><td class="n">19.2</td><td class="n">19.3</td></tr>
+            <tr><td>17〜18頭・芝</td><td class="n">17.0</td><td class="n">17.6</td><td class="n">16.4</td><td class="n">18.0</td><td class="n">18.2</td><td class="n">16.7</td><td class="n">16.4</td><td class="n">15.4</td></tr>
+            <tr><td>9〜13頭・芝</td><td class="n">27.3</td><td class="n">28.1</td><td class="n">27.2</td><td class="n">27.0</td><td class="n">27.6</td><td class="n">26.4</td><td class="n">26.6</td><td class="n">26.4</td></tr>
+            <tr><td>8頭以下・芝</td><td class="n">44.5</td><td class="n">40.7</td><td class="n">40.7</td><td class="n">42.6</td><td class="n">39.6</td><td class="n">35.1</td><td class="n">36.9</td><td class="n">39.2</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tbody-note">単位は%。16頭立ては各枠4,018出走（芝）・8,334出走（ダート）で完全に同数。複勝の基準は頭数によって変わるため、行をまたいだ比較はできません。</p>
+      <p>16頭立ての芝では、1枠20.2%に対して8枠17.8%で、差は2.4ポイント。出走数が4,018ずつなので偶然とは言い切れませんが、大きな差ではありません。ダートは1枠18.1%対8枠19.3%で、わずかに外が上。17〜18頭立ての芝では1枠17.0%・2枠17.6%に対し7枠16.4%・8枠15.4%と、内側がやや良くなります。9〜13頭立てでは1枠27.3%から8枠26.4%まで、ほぼ横並びです。</p>
+      <p>8頭以下の少頭数だけは傾向が違います。1枠44.5%に対し6枠35.1%と、9ポイント以上の差が出ました。少頭数では1枠＝馬番1で、最初のコーナーまでの距離が最も短い位置です。頭数が少ないほど内側の位置取りの価値が上がる、と読めます。</p>
+      <div class="point">
+        <p class="pt-title">POINT</p>
+        <p>枠の効果は、頭数が多いレースでは小さい。16頭立ての芝で2.4ポイント、9〜13頭立てでは1ポイント前後。むしろ「頭数」と「コース」のほうが結果に効きます。</p>
+      </div>
+
+      <h2 id="s6">6. 枠がはっきり効くコース</h2>
+      <p>コース別に内枠（1〜3枠）と外枠（6〜8枠）の複勝率を比べると、無視できない差が出る場所があります。100レース以上あるコースから、差の大きいものを並べます。</p>
+      <div class="table-wrap">
+        <table>
+          <caption>表4：内枠と外枠の複勝率差（100レース以上のコース）</caption>
+          <thead><tr><th>コース</th><th class="n">R数</th><th class="n">内枠 複勝率</th><th class="n">外枠 複勝率</th><th class="n">差</th></tr></thead>
+          <tbody>
+            <tr class="minus"><td>新潟 芝1000m（直線）</td><td class="n">126</td><td class="n">9.8%</td><td class="n">25.9%</td><td class="n">−16.1</td></tr>
+            <tr class="minus"><td>新潟 ダート1200m</td><td class="n">300</td><td class="n">17.2%</td><td class="n">23.9%</td><td class="n">−6.7</td></tr>
+            <tr class="minus"><td>函館 ダート1000m</td><td class="n">103</td><td class="n">23.3%</td><td class="n">28.9%</td><td class="n">−5.6</td></tr>
+            <tr class="minus"><td>東京 ダート1600m</td><td class="n">548</td><td class="n">17.3%</td><td class="n">22.4%</td><td class="n">−5.1</td></tr>
+            <tr class="minus"><td>阪神 ダート1400m</td><td class="n">390</td><td class="n">16.9%</td><td class="n">21.8%</td><td class="n">−4.9</td></tr>
+            <tr class="minus"><td>中山 ダート1800m</td><td class="n">678</td><td class="n">18.1%</td><td class="n">22.1%</td><td class="n">−4.1</td></tr>
+            <tr class="plus"><td>阪神 芝1200m</td><td class="n">131</td><td class="n">25.0%</td><td class="n">19.0%</td><td class="n">+6.0</td></tr>
+            <tr class="plus"><td>京都 芝1200m</td><td class="n">136</td><td class="n">24.0%</td><td class="n">18.6%</td><td class="n">+5.4</td></tr>
+            <tr class="plus"><td>東京 芝2000m</td><td class="n">199</td><td class="n">28.1%</td><td class="n">23.1%</td><td class="n">+5.0</td></tr>
+            <tr class="plus"><td>阪神 芝1400m</td><td class="n">187</td><td class="n">23.4%</td><td class="n">18.7%</td><td class="n">+4.7</td></tr>
+            <tr class="plus"><td>函館 芝1200m</td><td class="n">213</td><td class="n">24.9%</td><td class="n">20.7%</td><td class="n">+4.2</td></tr>
+            <tr class="plus"><td>中京 ダート1200m</td><td class="n">162</td><td class="n">22.1%</td><td class="n">18.1%</td><td class="n">+4.1</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tbody-note">差は内枠（1〜3枠）の複勝率から外枠（6〜8枠）を引いた値（ポイント）。プラスが内枠有利。</p>
+      <h3>新潟芝1000mの直線コース</h3>
+      <p>最も差が大きいのが新潟芝1000mの直線コースです。枠別の複勝率は1枠8.9%、2枠8.4%、3枠11.9%に対して、6枠18.7%、7枠26.6%、8枠30.9%。内枠と外枠で16ポイントの差があり、これは5年連続で同じ向きに出ています（年ごとの内枠−外枠の差は−12.6〜−22.1ポイント）。</p>
+      <p>直線コースにはコーナーがなく、枠順がそのまま走路の幅方向の位置になります。馬番1〜3の馬は走路の内側に集まり、馬群が密集しやすい。外側の馬は進路を取りやすい位置からスタートできます。同じレースでも、走る進路の選択肢の数が違うわけです。この5年間では、馬番16の複勝率が32.1%、馬番2が7.9%でした。</p>
+      <h3>ダート短距離の中枠・外枠</h3>
+      <p>新潟ダート1200mは内枠17.2%に対し外枠23.9%。このコースは15頭立てが中心で、スタートから最初のコーナーまでの距離が短く、内枠は包まれやすい構造です。東京ダート1600m（−5.1）、阪神ダート1400m（−4.9）、中山ダート1800m（−4.1）も外枠が上回り、いずれも5年すべてで同じ向きでした。</p>
+      <h3>内枠が効く芝短距離</h3>
+      <p>逆に内枠が強いのが阪神芝1200m（+6.0）、京都芝1200m（+5.4）、阪神芝1400m（+4.7）といった、コーナーが近くてきつい芝コースです。阪神芝1200mは5年すべてで内枠が上回り（+2.8〜+10.2）、再現性があります。京都芝1200mは5年のうち2020年だけ−7.1と逆転しており、こちらは年による振れが大きい項目です。</p>
+      <p>東京芝2000m（+5.0）も内枠が上回りましたが、2020年は+0.3とほぼ差がありません。コース単位の数字は、こうした年ごとのばらつきとセットで見てください。</p>
+
+      <h2 id="s7">7. 枠と脚質の組み合わせ</h2>
+      <p>枠の効果は、脚質と組み合わせると意味が変わります。同じ「逃げ」でも、内枠と外枠では置かれる状況が違うからです。</p>
+      <div class="table-wrap">
+        <table>
+          <caption>表5：枠グループ×脚質の複勝率</caption>
+          <thead><tr><th>コース</th><th>脚質</th><th class="n">内枠（1〜3）</th><th class="n">中枠（4〜5）</th><th class="n">外枠（6〜8）</th></tr></thead>
+          <tbody>
+            <tr><td>ダート</td><td>逃げ</td><td class="n">48.5%</td><td class="n">53.2%</td><td class="n">56.8%</td></tr>
+            <tr><td>ダート</td><td>先行</td><td class="n">36.5%</td><td class="n">38.5%</td><td class="n">39.4%</td></tr>
+            <tr><td>ダート</td><td>中団</td><td class="n">18.0%</td><td class="n">17.7%</td><td class="n">17.3%</td></tr>
+            <tr><td>ダート</td><td>後方</td><td class="n">6.1%</td><td class="n">6.2%</td><td class="n">6.2%</td></tr>
+            <tr><td>芝</td><td>逃げ</td><td class="n">40.8%</td><td class="n">43.3%</td><td class="n">42.0%</td></tr>
+            <tr><td>芝</td><td>先行</td><td class="n">34.9%</td><td class="n">34.4%</td><td class="n">31.1%</td></tr>
+            <tr><td>芝</td><td>中団</td><td class="n">21.8%</td><td class="n">22.8%</td><td class="n">21.6%</td></tr>
+            <tr><td>芝</td><td>後方</td><td class="n">9.7%</td><td class="n">10.2%</td><td class="n">10.6%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>ダートでは、外枠の逃げ馬の複勝率が56.8%と最も高く、内枠の逃げは48.5%。内枠の逃げは外から被されやすく、競り合いになると終いが甘くなります。芝では逆に、先行馬の複勝率が内枠34.9%・外枠31.1%と、内枠が上回ります。芝は位置取りのロスが少ない内枠の先行が素直に残りやすく、ダートは外から自由に運べる逃げが残りやすい、と整理できます。</p>
+      <p>中団・後方では枠による差がほとんどありません（ダート中団17.3〜18.0%、後方6.1〜6.2%）。後ろから行く馬にとって、枠は結果を左右する要因になりにくいということです。枠を見るべきなのは、前に行く馬を評価するときだと言えます。</p>
+
+      <h2 id="s8">8. 1番人気と枠の関係</h2>
+      <p>「内枠の1番人気は信頼できる」「外枠の1番人気は割り引く」という話もよく聞きます。5年分で確かめると、この説を支持する差は出ませんでした。</p>
+      <div class="table-wrap">
+        <table>
+          <caption>表6：1番人気の複勝率（枠別）</caption>
+          <thead><tr><th>枠</th><th class="n">芝</th><th class="n">ダート</th><th class="n">芝の1番人気 出走数</th></tr></thead>
+          <tbody>
+            <tr><td>1枠</td><td class="n">63.8%</td><td class="n">61.8%</td><td class="n">810</td></tr>
+            <tr><td>2枠</td><td class="n">60.8%</td><td class="n">61.4%</td><td class="n">901</td></tr>
+            <tr><td>3枠</td><td class="n">62.3%</td><td class="n">64.3%</td><td class="n">959</td></tr>
+            <tr><td>4枠</td><td class="n">63.9%</td><td class="n">62.5%</td><td class="n">1,048</td></tr>
+            <tr><td>5枠</td><td class="n">66.8%</td><td class="n">64.1%</td><td class="n">1,065</td></tr>
+            <tr><td>6枠</td><td class="n">66.1%</td><td class="n">66.1%</td><td class="n">1,089</td></tr>
+            <tr><td>7枠</td><td class="n">64.7%</td><td class="n">68.0%</td><td class="n">1,249</td></tr>
+            <tr><td>8枠</td><td class="n">62.2%</td><td class="n">66.2%</td><td class="n">1,241</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tbody-note">芝の1番人気は全体で63.9%、ダートは64.5%。枠による差は芝で最大6.0ポイント、ダートで6.6ポイントですが、枠ごとの母数が800〜1,250頭と小さいため、この差は偶然の範囲を含みます。</p>
+      <p>芝の1番人気は1枠63.8%、8枠62.2%でほぼ同じ。ダートは1枠61.8%、8枠66.2%と外枠がやや高く、内枠の数字は低めです。ただ、いずれも母数が1,000前後しかないため、数ポイントの差で1番人気の評価を動かすのは危険です。枠は、1番人気の信頼度を左右する要因としては弱い、というのが5年分の結論です。</p>
+
+      <h2 id="s9">9. 馬番そのものに優劣はあるか</h2>
+      <p>16頭立てに限って、馬番1〜16の複勝率を並べると、18.0%から19.5%の範囲に収まりました。最も高いのが馬番10（19.5%）、最も低いのが馬番7（18.0%）で、上下の差は1.5ポイント。内から外へ下がる、あるいは上がるといった単調な傾きは見られません。</p>
+      <p>つまり、馬番そのものに優劣があるわけではなく、意味を持つのは「枠」と「頭数」、そして「そのコースの構造」です。馬番1と2が同じ1枠に入るように、馬番は枠にまとめられます。馬番を単独で見るより、枠で捉えたほうが整理しやすくなります。</p>
+      <p>ただし、直線コースの新潟芝1000mだけは例外で、馬番がそのまま走路の横位置になります。このコースでは馬番16が32.1%、馬番15が28.3%と、大きな番号の馬が上位に来ています。コーナーのないコースでは、馬番をそのまま位置と読む必要があります。</p>
+
+      <h2 id="s10">10. 実戦での使い方とチェックリスト</h2>
+      <p>ここまでの内容を予想に活かすときの手順です。</p>
+      <ol>
+        <li>まずコースを見る。内枠が効くコース、外枠が効くコース、どちらでもないコースに分かれる。</li>
+        <li>頭数を確認する。多頭数では枠の差は小さく、少頭数では内枠の価値が上がる。</li>
+        <li>前に行く馬かどうかで重みを変える。ダートの逃げは外枠、芝の先行は内枠を高く見る。</li>
+        <li>当日の馬場を見る。内が荒れている日、水が浮いている日は、表の傾向が逆転することがある。</li>
+        <li>確定枠順で見る。出走取消や除外があれば馬番が繰り上がり、枠も変わる。</li>
+        <li>枠だけで本命を入れ替えない。枠は位置取りのコストの話で、能力差ではない。</li>
+      </ol>
+      <p>とくに最後の項目は大事です。この記事で扱った差の多くは、複勝率で2〜6ポイント程度。1番人気と2番人気の間の信頼度差より小さいことがほとんどです。枠は「同程度の実力の馬が並んだときの、最後のひと押し」として使うのが現実的です。逆に、新潟芝1000mの直線コースのように16ポイントの差が5年続いている場所は、積極的に評価に組み込む価値があります。</p>
+
+      <h2>まとめ</h2>
+      <p>5年分・16,638レースを枠番で分けると、全体では「内枠有利」とも「外枠有利」とも言えない、という結論になりました。16頭立ての芝で2.4ポイント、ダートではむしろ外が1.2ポイント上。9〜13頭立てではほぼ横並びです。枠の効果は、頭数が多く条件が揃ったレースほど小さくなります。</p>
+      <p>一方で、コースを絞ると話が変わります。新潟芝1000mの直線コースは内枠9.8%対外枠25.9%で5年連続、中山ダート1800mや東京ダート1600mは外枠が4〜5ポイント上回る状態が続いています。阪神芝1200mのように内枠が5年連続で上回るコースもあります。枠は「全体の傾向」ではなく「コースごとの傾向」として扱うほうが、予想の材料として使えます。</p>
+
+      <div class="note">
+        本記事の数値は、2016〜2020年のJRA平地レース（芝・ダート）16,638レース・235,981出走を枠番・頭数・脚質別に集計したものです。統計的な記録を示すものであり、個々のレースの結果や的中を保証するものではありません。枠番は出走頭数と馬番から決まるため、出走取消などで馬番が変われば枠も変わります。馬券の購入は20歳になってから、ご自身の判断でお楽しみください。
+      </div>
+
+      <div class="pager">
+        <a href="column-course-characteristics.html" class="ghost">← 前のコラム：コース別の脚質・ラップ</a>
+        <a href="columns.html">コラム一覧へ →</a>
+      </div>
+    </article>
+
+  </main>
+
+  <footer>
+    <nav class="footer-nav">
+      <a href="index.html">トップ</a>
+      <a href="jra.html">全レースAI予想</a>
+      <a href="columns.html">データ検証コラム</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="about.html">運営者情報</a>
+      <a href="contact.html">お問い合わせ</a>
+    </nav>
+    <p class="footer-copy">&copy; 2026 おるの重賞予想ラボ All Rights Reserved.<br>
+    掲載するデータは過去のレース結果を集計した統計的な記録です。的中や利益を保証するものではありません。<br>
+    馬券の購入は20歳になってから。無理のない資金でお楽しみください。</p>
+  </footer>
+
+</body>
+</html>
