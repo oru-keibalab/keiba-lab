@@ -163,6 +163,18 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://keibayosou-lab.com/jra-20261226.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://keibayosou-lab.com/jra-20261220.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://keibayosou-lab.com/jra-20261213.html</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -212,11 +224,11 @@
   </url>
   <url>
     <loc>https://keibayosou-lab.com/arima-2026.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://keibayosou-lab.com/hopeful-2026.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://keibayosou-lab.com/column-stable-comments-2.html</loc>
