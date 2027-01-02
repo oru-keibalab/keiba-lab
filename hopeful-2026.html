@@ -104,7 +104,13 @@
     @media (min-width: 560px) {
       .cols-grid { grid-template-columns: 1fr 1fr; }
     }
-  </style>
+  
+    /* 著者ボックス（2027-01-02追加） */
+    .author-box { display: flex; gap: 12px; align-items: flex-start; background: #f8fafc; border: 1px solid var(--border-color); border-radius: 12px; padding: 12px 14px; margin: 18px 0 0; }
+    .author-avatar { width: 44px; height: 44px; border-radius: 50%; border: 2px solid #e2e8f0; object-fit: cover; background: #fff; flex: 0 0 44px; }
+    .author-name { font-size: 12.5px; font-weight: 900; color: var(--text-main); line-height: 1.6; margin: 0; }
+    .author-desc { font-size: 11.5px; color: var(--text-muted); line-height: 1.75; margin: 2px 0 0; }
+</style>
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3397945120006389" crossorigin="anonymous"></script>
 </head>
@@ -182,6 +188,20 @@
 <p>最終結論では、印の理由を数字とともに明記します。どの材料で評価を上げ、どの材料で割引いたかが分かる形で発表します。</p>
 <p>年末の2歳王決定戦として、ここでの結果は翌年のクラシック戦線にもつながります。考察の段階から材料をそろえ、最終結論で理由を明記して発表します。</p>
       <div class="note">本記事の数値は過去レースの集計による統計的な傾向です。個々のレースの結果や的中を保証するものではありません。馬券の購入は20歳になってから、ご自身の判断でお楽しみください。</div>
+      <div class="related-box" style="background:#ffffff; border:1px solid var(--border-color); border-radius:12px; padding:12px 16px; margin:16px 0 0;">
+        <p style="font-size:11.5px; font-weight:900; color:var(--accent); letter-spacing:0.04em; margin:0 0 6px;">あわせて読みたい</p>
+        <ul style="margin:0 0 0 1.1em;">
+          <li style="font-size:12.5px; margin-bottom:4px;"><a href="arima-2026.html" style="color:#1d4ed8; text-decoration:none;">有馬記念2026 過去10年データ分析・傾向（終了アーカイブ）</a></li>
+          <li style="font-size:12.5px; margin-bottom:4px;"><a href="columns.html" style="color:#1d4ed8; text-decoration:none;">データ検証コラム一覧（全16本）</a></li>
+        </ul>
+      </div>
+      <div class="author-box">
+        <img src="profile.png" alt="おる" class="author-avatar">
+        <div>
+          <p class="author-name">おる（ORU）｜おるの重賞予想ラボ 管理人</p>
+          <p class="author-desc">競馬歴9年。JRA公式発表の過去レース結果を独自に集計し、経験則が本当に効くのかをデータで確かめる検証コラムを連載しています。X（<a href="https://x.com/keiba114ne" target="_blank" rel="noopener noreferrer">@keiba114ne</a>）でも情報を発信しています。</p>
+        </div>
+      </div>
       <div class="pager"><a href="index.html" class="ghost">← トップへ戻る</a><a href="columns.html">データ検証コラム一覧 →</a></div>
     </article>
   </main>

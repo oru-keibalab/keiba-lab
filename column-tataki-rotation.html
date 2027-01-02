@@ -117,6 +117,19 @@
     @media (min-width: 560px) {
       .cols-grid { grid-template-columns: 1fr 1fr; }
     }
+  
+    /* 著者ボックス・出典注記・関連リンク（2027-01-02追加） */
+    .author-box { display: flex; gap: 12px; align-items: flex-start; background: #f8fafc; border: 1px solid var(--border-color); border-radius: 12px; padding: 12px 14px; margin: 18px 0 0; }
+    .author-avatar { width: 44px; height: 44px; border-radius: 50%; border: 2px solid #e2e8f0; object-fit: cover; background: #fff; flex: 0 0 44px; }
+    .author-name { font-size: 12.5px; font-weight: 900; color: var(--text-main); line-height: 1.6; margin: 0; }
+    .author-desc { font-size: 11.5px; color: var(--text-muted); line-height: 1.75; margin: 2px 0 0; }
+    .source-note { font-size: 11px; color: var(--text-muted); line-height: 1.75; margin: 14px 0 0; }
+    .related-box { background: #ffffff; border: 1px solid var(--border-color); border-radius: 12px; padding: 12px 16px; margin: 16px 0 0; }
+    .related-title { font-size: 11.5px; font-weight: 900; color: var(--accent); letter-spacing: 0.04em; margin: 0 0 6px; }
+    .related-box ul { margin: 0 0 0 1.1em; }
+    .related-box li { font-size: 12.5px; margin-bottom: 4px; }
+    .related-box a { color: #1d4ed8; text-decoration: none; }
+    .archive-notice { font-size: 12px; color: #64748b; line-height: 1.8; }
   </style>
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3397945120006389" crossorigin="anonymous"></script>
@@ -158,7 +171,7 @@
     <article class="card">
       <span class="page-kicker">DATA VERIFICATION COLUMN 15</span>
       <h1>【叩き2戦目・3戦目検証】休み明けローテで複勝率はどう変わるか 30万出走で確かめる</h1>
-      <p class="meta">公開：2026年12月25日／対象データ：JRA平地2017〜2025年（休み明け＝前走から60日以上）307,034出走・26,776レース</p>
+      <p class="meta">公開：2026年12月25日／著者：おる／対象データ：JRA平地2017〜2025年（休み明け＝前走から60日以上）307,034出走・26,776レース</p>
       <p class="lead">競馬では「叩き2戦目は走る」「3戦目で本調子」という経験則がよく語られます。休み明けのレースを使って2走目、3走目は成績が上がるのか。JRA平地2017〜2025年の休み明けローテ307,034出走を、1〜4戦目以降の複勝率・回収率・前走比馬体重で検証しました。</p>
 
       <div class="toc">
@@ -338,6 +351,22 @@
         本記事の数値は、JRA平地2017年1月1日〜2025年12月28日のレース結果（着順・人気・単勝払戻・複勝払戻・馬体重）を、同一馬の前走からの日数で「休み明けローテ」に区切って集計したものです。休み明け＝前走から60日以上、長期休み明け＝90日以上。デビュー戦から連続するローテは対象外です。3戦目に進めるのは故障や引退をせず順調に使われた馬だけという選抜（生存バイアス・継続出走バイアス）を含みます。統計的な記録を示すものであり、個々のレースの結果や的中を保証するものではありません。馬券の購入は20歳になってから、ご自身の判断でお楽しみください。
       </div>
 
+      <p class="source-note">※本記事は、JRA公式発表の過去レース結果等をもとに、当サイトが独自に集計・作成したものです。集計方法・対象期間は本文および記事末の注記のとおりです。馬券の購入はご自身の判断・責任でお願いします。</p>
+      <div class="author-box">
+        <img src="profile.png" alt="おる" class="author-avatar">
+        <div>
+          <p class="author-name">おる（ORU）｜おるの重賞予想ラボ 管理人</p>
+          <p class="author-desc">競馬歴9年。JRA公式発表の過去レース結果を独自に集計し、経験則が本当に効くのかをデータで確かめる検証コラムを連載しています。X（<a href="https://x.com/keiba114ne" target="_blank" rel="noopener noreferrer">@keiba114ne</a>）でも情報を発信しています。</p>
+        </div>
+      </div>
+      <div class="related-box">
+        <p class="related-title">あわせて読みたい</p>
+        <ul>
+          <li><a href="column-age4-weight.html">【明け4歳・斤量増検証】12月の3歳と1月の明け4歳、成績はどう変わるか 44,282出走で確かめる</a></li>
+          <li><a href="column-class-strategy.html">【クラス別検証】新馬・1勝クラスと上級条件で変わる見方</a></li>
+          <li><a href="arima-2026.html">有馬記念2026 過去10年データ分析・傾向（終了アーカイブ）</a></li>
+        </ul>
+      </div>
       <div class="pager">
         <a href="column-nankan-pace.html" class="ghost">← 前のコラム：南関東・前潰れ展開と上がり3Fの検証</a>
         <a href="columns.html">コラム一覧へ →</a>
