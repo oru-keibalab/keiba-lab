@@ -117,6 +117,19 @@
     @media (min-width: 560px) {
       .cols-grid { grid-template-columns: 1fr 1fr; }
     }
+  
+    /* 著者ボックス・出典注記・関連リンク（2027-01-02追加） */
+    .author-box { display: flex; gap: 12px; align-items: flex-start; background: #f8fafc; border: 1px solid var(--border-color); border-radius: 12px; padding: 12px 14px; margin: 18px 0 0; }
+    .author-avatar { width: 44px; height: 44px; border-radius: 50%; border: 2px solid #e2e8f0; object-fit: cover; background: #fff; flex: 0 0 44px; }
+    .author-name { font-size: 12.5px; font-weight: 900; color: var(--text-main); line-height: 1.6; margin: 0; }
+    .author-desc { font-size: 11.5px; color: var(--text-muted); line-height: 1.75; margin: 2px 0 0; }
+    .source-note { font-size: 11px; color: var(--text-muted); line-height: 1.75; margin: 14px 0 0; }
+    .related-box { background: #ffffff; border: 1px solid var(--border-color); border-radius: 12px; padding: 12px 16px; margin: 16px 0 0; }
+    .related-title { font-size: 11.5px; font-weight: 900; color: var(--accent); letter-spacing: 0.04em; margin: 0 0 6px; }
+    .related-box ul { margin: 0 0 0 1.1em; }
+    .related-box li { font-size: 12.5px; margin-bottom: 4px; }
+    .related-box a { color: #1d4ed8; text-decoration: none; }
+    .archive-notice { font-size: 12px; color: #64748b; line-height: 1.8; }
   </style>
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3397945120006389" crossorigin="anonymous"></script>
@@ -158,7 +171,7 @@
     <article class="card">
       <span class="page-kicker">DATA VERIFICATION COLUMN 04</span>
       <h1>【馬場×血統検証】良・稍重・重不良で変わる種牡馬適性と馬場バイアスの読み方</h1>
-      <p class="meta">公開：2026年12月13日／対象データ：JRA 2016〜2026年 510,614出走・6,132行</p>
+      <p class="meta">公開：2026年12月13日／著者：おる／対象データ：JRA 2016〜2026年 510,614出走・6,132行</p>
       <p class="lead">朝から降り続いた雨で馬場が重くなったとき、「この血統は道悪が苦手」「この父系は湿った芝が得意」という話をよく耳にします。それは本当なのか。10年分・51万出走を父（種牡馬）と馬場状態で分けて集計すると、得意不得意がはっきり分かれる父がいる一方、同じ父でも芝とダートで正反対になる例がありました。</p>
 
       <div class="toc">
@@ -259,6 +272,22 @@
         本記事の数値は、2016〜2026年のJRAレース510,614出走を父・コース・馬場状態別に集計したものです。統計的な傾向を示すものであり、個々のレースの結果や的中を保証するものではありません。馬券の購入は20歳になってから、ご自身の判断でお楽しみください。
       </div>
 
+      <p class="source-note">※本記事は、JRA公式発表の過去レース結果等をもとに、当サイトが独自に集計・作成したものです。集計方法・対象期間は本文および記事末の注記のとおりです。馬券の購入はご自身の判断・責任でお願いします。</p>
+      <div class="author-box">
+        <img src="profile.png" alt="おる" class="author-avatar">
+        <div>
+          <p class="author-name">おる（ORU）｜おるの重賞予想ラボ 管理人</p>
+          <p class="author-desc">競馬歴9年。JRA公式発表の過去レース結果を独自に集計し、経験則が本当に効くのかをデータで確かめる検証コラムを連載しています。X（<a href="https://x.com/keiba114ne" target="_blank" rel="noopener noreferrer">@keiba114ne</a>）でも情報を発信しています。</p>
+        </div>
+      </div>
+      <div class="related-box">
+        <p class="related-title">あわせて読みたい</p>
+        <ul>
+          <li><a href="column-baba-cushion.html">【馬場状態・クッション値検証】良〜不良と含水率で変わる時計と脚質</a></li>
+          <li><a href="column-course-characteristics.html">【コース別検証】脚質・ラップ・人気信頼度を16,638レースで比較</a></li>
+          <li><a href="hopeful-2026.html">ホープフルS2026 過去10年データ分析・傾向（終了アーカイブ）</a></li>
+        </ul>
+      </div>
       <div class="pager">
         <a href="column-workout-pattern.html" class="ghost">← 前のコラム：走る追い切りの見分け方</a>
         <a href="columns.html">コラム一覧へ →</a>
