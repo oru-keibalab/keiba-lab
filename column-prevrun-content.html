@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>【前走の走り内容8分類検証】同じ「前走着順」でも次走複勝率は最大11.0%違う 過去10年409,007ペアで確かめる | おるの重賞予想ラボ</title>
+  <meta name="description" content="JRA平地2017〜2026年の連続出走ペア409,007件を集計。前走の走り内容を8分類すると、同じ「前走2〜3着」でも次走複勝率は終い加速51.5%とスロー恩好走40.5%で11.0%↑の差（検証2025〜2026年）。前走着順帯ごとの複勝率・回収率、人気補正後に残った「終い加速」、10年の再現性を整理します。">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="sVI1GOg4cQMqHlO1eDTc6qngZ6FfMN494CDo5JnYznw">
+  <link rel="canonical" href="https://keibayosou-lab.com/column-prevrun-content.html">
+  <link rel="icon" type="image/png" href="profile.png">
+  <link rel="apple-touch-icon" href="profile.png">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://keibayosou-lab.com/column-prevrun-content.html">
+  <meta property="og:site_name" content="おるの重賞予想ラボ">
+  <meta property="og:title" content="【前走の走り内容8分類検証】同じ「前走着順」でも次走複勝率は最大11.0%違う 過去10年409,007ペアで確かめる | おるの重賞予想ラボ">
+  <meta property="og:description" content="JRA平地2017〜2026年の連続出走ペア409,007件を集計。前走の走り内容を8分類すると、同じ「前走2〜3着」でも次走複勝率は終い加速51.5%とスロー恩好走40.5%で11.0%↑の差（検証2025〜2026年）。前走着順帯ごとの複勝率・回収率、人気補正後に残った「終い加速」、10年の再現性を整理します。">
+  <meta property="og:image" content="https://keibayosou-lab.com/profile.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@keiba114ne">
+  <meta name="twitter:title" content="【前走の走り内容8分類検証】同じ「前走着順」でも次走複勝率は最大11.0%違う 過去10年409,007ペアで確かめる | おるの重賞予想ラボ">
+  <meta name="twitter:description" content="JRA平地2017〜2026年の連続出走ペア409,007件を集計。前走の走り内容を8分類すると、同じ「前走2〜3着」でも次走複勝率は終い加速51.5%とスロー恩好走40.5%で11.0%↑の差（検証2025〜2026年）。前走着順帯ごとの複勝率・回収率、人気補正後に残った「終い加速」、10年の再現性を整理します。">
+  <meta name="twitter:image" content="https://keibayosou-lab.com/profile.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "【前走の走り内容8分類検証】同じ「前走着順」でも次走複勝率は最大11.0%違う 過去10年409,007ペアで確かめる",
+    "description": "JRA平地2017〜2026年の連続出走ペア409,007件を集計。前走の走り内容を8分類すると、同じ「前走2〜3着」でも次走複勝率は終い加速51.5%とスロー恩好走40.5%で11.0%↑の差（検証2025〜2026年）。前走着順帯ごとの複勝率・回収率、人気補正後に残った「終い加速」、10年の再現性を整理します。",
+    "url": "https://keibayosou-lab.com/column-prevrun-content.html",
+    "datePublished": "2027-01-03",
+    "dateModified": "2027-01-03",
+    "author": { "@type": "Person", "name": "おる", "url": "https://x.com/keiba114ne" },
+    "publisher": { "@type": "Person", "name": "おる", "url": "https://keibayosou-lab.com/" },
+    "isPartOf": { "@type": "WebSite", "name": "おるの重賞予想ラボ", "url": "https://keibayosou-lab.com/" }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-main: #f8fafc;
+      --bg-card: #ffffff;
+      --border-color: #e2e8f0;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --accent: #059669;
+      --accent-dim: #ecfdf5;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body { background-color: var(--bg-main); color: var(--text-main); font-family: 'Noto Sans JP', sans-serif; line-height: 1.95; padding-bottom: 40px; }
+    a { color: #1d4ed8; }
+    header { background: linear-gradient(180deg, rgba(4, 36, 25, 0.52) 0%, rgba(4, 36, 25, 0.72) 100%), url('header-banner.jpg') center 50% / cover no-repeat; color: #fff; padding: 20px 0 16px; box-shadow: 0 4px 12px rgba(4, 120, 87, 0.2); text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85), 0 0 10px rgba(0, 0, 0, 0.45); }
+    .header-inner { max-width: 680px; margin: 0 auto; padding: 0 16px; display: flex; justify-content: center; }
+    .brand-wrap { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
+    .brand-avatar { width: 46px; height: 46px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.2); object-fit: cover; background: #fff; }
+    .brand-title { font-size: 20px; font-weight: 900; letter-spacing: -0.5px; line-height: 1.3; display: block; }
+    .brand-sub { font-family: 'Montserrat', sans-serif; font-size: 9.5px; font-weight: 700; color: rgba(255,255,255,0.75); letter-spacing: 1.4px; display: block; margin-top: 2px; }
+    .cross-bar { background: #0f172a; padding: 9px 16px; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+    .cross-btn { display: inline-flex; align-items: center; gap: 6px; padding: 5px 14px; border-radius: 20px; font-size: 11.5px; font-weight: 700; text-decoration: none; background: #f59e0b; color: #0f172a; }
+    .cross-btn.x { background: #1e293b; color: #fff; border: 1px solid #334155; }
+    .site-nav { max-width: 680px; margin: 0 auto; padding: 10px 16px 0; display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: center; }
+    .site-nav a { font-size: 11.5px; font-weight: 700; color: #334155; text-decoration: none; padding: 2px 2px 3px; border-bottom: 2px solid transparent; }
+    .site-nav a.on { color: var(--accent); border-bottom-color: var(--accent); }
+    .breadcrumb { max-width: 680px; margin: 10px auto 0; padding: 0 16px; font-size: 11px; color: var(--text-muted); }
+    .breadcrumb a { color: var(--text-muted); text-decoration: none; }
+    main.wrap { max-width: 680px; margin: 0 auto; padding: 0 16px; }
+    .card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 14px; padding: 24px 20px 28px; margin: 14px 0 0; box-shadow: 0 2px 8px rgba(15,23,42,0.04); }
+    .page-kicker { display: inline-block; background: var(--accent-dim); color: var(--accent); font-size: 10.5px; font-weight: 800; letter-spacing: 0.08em; padding: 2px 10px; border-radius: 20px; margin-bottom: 10px; }
+    h1 { font-size: 21px; font-weight: 900; letter-spacing: -0.4px; line-height: 1.5; margin-bottom: 8px; }
+    .meta { font-size: 11px; color: var(--text-muted); margin-bottom: 16px; }
+    .lead { font-size: 13.5px; color: #334155; margin-bottom: 10px; }
+    h2 { font-size: 15.5px; font-weight: 900; color: var(--text-main); margin: 30px 0 10px; padding-left: 10px; border-left: 4px solid var(--accent); line-height: 1.6; }
+    h3 { font-size: 13.5px; font-weight: 900; margin: 20px 0 6px; color: #065f46; }
+    p, li { font-size: 13.5px; color: #1e293b; }
+    p + p { margin-top: 10px; }
+    ul, ol { margin: 8px 0 0 1.3em; }
+    li { margin-bottom: 6px; }
+    strong { font-weight: 900; }
+    .toc { background: #f8fafc; border: 1px solid var(--border-color); border-radius: 10px; padding: 12px 16px; margin: 14px 0 6px; }
+    .toc p { font-size: 11.5px; font-weight: 800; color: var(--text-muted); margin-bottom: 4px; }
+    .toc ol { margin: 0 0 0 1.2em; }
+    .toc li { font-size: 12px; margin-bottom: 2px; }
+    .toc a { color: #1d4ed8; text-decoration: none; }
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 10px 0 6px; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; min-width: 460px; }
+    caption { caption-side: top; text-align: left; font-size: 11.5px; font-weight: 800; color: var(--text-muted); padding: 0 0 6px; }
+    th, td { padding: 8px 9px; border-bottom: 1px solid var(--border-color); text-align: left; white-space: nowrap; }
+    th.n { text-align: right; }
+    td:first-child, th:first-child { white-space: normal; min-width: 8.5em; }
+    th { background: #f1f5f9; color: #334155; font-weight: 800; font-size: 11.5px; }
+    td.n { text-align: right; }
+    tr.plus td { background: #f0fdf4; }
+    tr.minus td { background: #fef2f2; }
+    .tbody-note { font-size: 11px; color: var(--text-muted); margin-top: 4px; line-height: 1.7; }
+    .note { background: #f8fafc; border: 1px solid var(--border-color); border-radius: 10px; padding: 12px 14px; margin-top: 12px; font-size: 12.5px; color: #334155; }
+    .point { background: var(--accent-dim); border-left: 4px solid var(--accent); border-radius: 0 10px 10px 0; padding: 12px 16px; margin: 14px 0; }
+    .point p { font-size: 13px; }
+    .point .pt-title { font-size: 11.5px; font-weight: 900; color: var(--accent); letter-spacing: 0.04em; margin-bottom: 3px; }
+    .cols-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 12px; }
+    .col-card { display: block; background: #fff; border: 1px solid var(--border-color); border-radius: 12px; padding: 16px 16px 18px; text-decoration: none; color: inherit; box-shadow: 0 2px 6px rgba(15,23,42,0.04); }
+    .col-card:hover { border-color: var(--accent); }
+    .col-num { font-family: 'Montserrat', sans-serif; font-size: 10.5px; font-weight: 800; color: var(--accent); letter-spacing: 0.1em; }
+    .col-title { display: block; font-size: 14px; font-weight: 900; line-height: 1.6; margin: 3px 0 6px; color: var(--text-main); }
+    .col-desc { display: block; font-size: 12px; color: #475569; line-height: 1.8; }
+    .col-meta { display: block; margin-top: 8px; font-size: 10.5px; font-weight: 700; color: var(--text-muted); }
+    .pager { display: flex; justify-content: space-between; gap: 10px; margin: 26px 0 0; flex-wrap: wrap; }
+    .pager a { flex: 1 1 45%; display: block; background: #0f172a; color: #fff; text-decoration: none; border-radius: 10px; padding: 10px 14px; font-size: 12px; font-weight: 700; line-height: 1.6; }
+    .pager a.ghost { background: #e2e8f0; color: #0f172a; }
+    .back { text-align: center; margin: 22px 0 0; }
+    .back a { display: inline-block; background: #0f172a; color: #fff; padding: 9px 22px; border-radius: 22px; font-size: 12.5px; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgba(15,23,42,0.2); }
+    footer { max-width: 680px; margin: 30px auto 0; padding: 20px 16px 0; border-top: 1px solid var(--border-color); text-align: center; font-size: 11px; color: var(--text-muted); }
+    .footer-nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 16px; margin-bottom: 8px; }
+    .footer-nav a { color: #1d4ed8; font-weight: 700; text-decoration: none; font-size: 11.5px; }
+    .footer-copy { font-size: 10.5px; color: #94a3b8; line-height: 1.8; }
+    @media (min-width: 560px) {
+      .cols-grid { grid-template-columns: 1fr 1fr; }
+    }
+  
+    /* 著者ボックス・出典注記・関連リンク（2027-01-02追加） */
+    .author-box { display: flex; gap: 12px; align-items: flex-start; background: #f8fafc; border: 1px solid var(--border-color); border-radius: 12px; padding: 12px 14px; margin: 18px 0 0; }
+    .author-avatar { width: 44px; height: 44px; border-radius: 50%; border: 2px solid #e2e8f0; object-fit: cover; background: #fff; flex: 0 0 44px; }
+    .author-name { font-size: 12.5px; font-weight: 900; color: var(--text-main); line-height: 1.6; margin: 0; }
+    .author-desc { font-size: 11.5px; color: var(--text-muted); line-height: 1.75; margin: 2px 0 0; }
+    .source-note { font-size: 11px; color: var(--text-muted); line-height: 1.75; margin: 14px 0 0; }
+    .related-box { background: #ffffff; border: 1px solid var(--border-color); border-radius: 12px; padding: 12px 16px; margin: 16px 0 0; }
+    .related-title { font-size: 11.5px; font-weight: 900; color: var(--accent); letter-spacing: 0.04em; margin: 0 0 6px; }
+    .related-box ul { margin: 0 0 0 1.1em; }
+    .related-box li { font-size: 12.5px; margin-bottom: 4px; }
+    .related-box a { color: #1d4ed8; text-decoration: none; }
+    .archive-notice { font-size: 12px; color: #64748b; line-height: 1.8; }
+    /* 定義表（前走の走り内容8分類）2027-01-03追加 */
+    table.def-table { min-width: 0; }
+    table.def-table td, table.def-table th { white-space: normal; }
+    table.def-table td:first-child, table.def-table th:first-child { min-width: 2.8em; white-space: nowrap; }
+    table.def-table td:nth-child(2), table.def-table th:nth-child(2) { min-width: 5.2em; white-space: nowrap; }
+    table.def-table td:nth-child(3) { font-size: 11.5px; line-height: 1.7; }
+  </style>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3397945120006389" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="brand-wrap">
+        <img src="profile.png" alt="おるの重賞予想ラボ" class="brand-avatar">
+        <div>
+          <span class="brand-title">おるの重賞予想ラボ</span>
+          <span class="brand-sub">HUMAN × AI HYBRID RACING LAB</span>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <!-- 相互リンク -->
+  <div class="cross-bar">
+    <a href="https://local.keibayosou-lab.com/" class="cross-btn" target="_blank" rel="noopener">🌙 地方競馬ナビ（平日毎日更新中） →</a>
+    <a href="https://x.com/keiba114ne" class="cross-btn x" target="_blank" rel="noopener">𝕏 @keiba114ne をフォロー</a>
+  </div>
+
+  <!-- サイト内ナビ -->
+  <nav class="site-nav">
+    <a href="index.html">トップ</a>
+    <a href="jra.html">全レースAI予想</a>
+    <a href="columns.html" class="on">データ検証コラム</a>
+    <a href="about.html">運営者情報</a>
+    <a href="privacy.html">プライバシーポリシー</a>
+    <a href="contact.html">お問い合わせ</a>
+  </nav>
+
+  <div class="breadcrumb"><a href="index.html">トップ</a> ／ <a href="columns.html">データ検証コラム</a> ／ 前走の走り内容8分類の検証</div>
+
+  <main class="wrap">
+    <article class="card">
+      <span class="page-kicker">DATA VERIFICATION COLUMN 17</span>
+      <h1>【前走の走り内容8分類検証】同じ「前走着順」でも次走複勝率は最大11.0%違う 過去10年409,007ペアで確かめる</h1>
+      <p class="meta">公開：2027年1月3日／著者：おる／対象データ：JRA平地2017〜2026年の連続出走ペア409,007件（学習2017〜2024年・検証2025〜2026年）</p>
+      <p class="lead">「前走7着だったから切る」「前走1着だから買い」——前走着順だけで次のレースを判断していませんか。同じ1着でも、同じ7着でも、レースの中身は違います。JRA平地2017〜2026年の連続出走ペア409,007件をもとに、前走の走り内容を8つに分類し、同じ前走着順どうしで次走の複勝率と回収率を比べました。</p>
+
+      <div class="point">
+        <p class="pt-title">先に結論</p>
+        <p>同じ前走着順でも、前走の走り内容で次走の複勝率は大きく違いました。同じ「前走2〜3着」なら、終い加速 51.5% と スロー恩好走 40.5% で 11.0%↑の差（検証2025〜2026年）。同じ「前走7〜9着」でも、前崩れ見直し 21.8% と 平均平凡 14.5% で 7.3%↑の差です。</p>
+        <p>ただし、次走の人気はすでに走り内容をかなり織り込んでいます。人気順の期待値を補正した後に検証期でもはっきり残ったのは「終い加速（前走2〜3着）」の +3.7%↑だけでした。</p>
+        <p>単体で機械的に買って100%を安定して超えるラベルはありません。同じ前走着順の馬を並べ替える「比較用の物差し」として使うのが現実的です。</p>
+      </div>
+
+      <div class="toc">
+        <p>この記事の内容</p>
+        <ol>
+          <li><a href="#s1">結論：同じ着順でも最大11.0%↑の差</a></li>
+          <li><a href="#s2">検証データと8分類の定義</a></li>
+          <li><a href="#s3">前走着順帯別の成績（学習 vs 検証）</a></li>
+          <li><a href="#s4">効いた3パターンと2つの罠</a></li>
+          <li><a href="#s5">人気補正：市場はどこまで織り込んでいるか</a></li>
+          <li><a href="#s6">分解：上がり上位×加速ラップ</a></li>
+          <li><a href="#s7">年別の再現性</a></li>
+          <li><a href="#s8">実戦での使い方と限界</a></li>
+          <li><a href="#s9">まとめ</a></li>
+        </ol>
+      </div>
+
+      <h2 id="s1">1. 結論：同じ前走着順でも走り内容で最大11.0%↑の差</h2>
+      <p>まずは早見表です。検証期（2025〜2026年）の次走複勝率を、同じ前走着順の帯の中で比べました。各帯の「評価アップ↑」と「注意・平凡↓」の差が、そのまま走り内容の効き幅になります。</p>
+      <div class="table-wrap">
+        <table>
+          <caption>表1：前走着順帯ごとの早見表（検証2025〜2026年・次走複勝率）</caption>
+          <thead><tr><th>前走の着順帯</th><th class="n">評価アップ↑</th><th class="n">複勝率</th><th class="n">注意・平凡↓</th><th class="n">複勝率</th><th class="n">差</th></tr></thead>
+          <tbody>
+            <tr><td>前走1着（勝った馬）</td><td class="n">王道押切</td><td class="n">34.4%</td><td class="n">スロー恩好走</td><td class="n">25.3%</td><td class="n">9.1%↑</td></tr>
+            <tr class="plus"><td>前走2〜3着（好走馬）</td><td class="n">終い加速</td><td class="n">51.5%</td><td class="n">スロー恩好走</td><td class="n">40.5%</td><td class="n">11.0%↑</td></tr>
+            <tr><td>前走4〜6着（惜敗馬）</td><td class="n">前傾粘投</td><td class="n">32.2%</td><td class="n">平均平凡</td><td class="n">25.1%</td><td class="n">7.2%↑</td></tr>
+            <tr><td>前走7〜9着（中位敗退馬）</td><td class="n">前崩れ見直し</td><td class="n">21.8%</td><td class="n">平均平凡</td><td class="n">14.5%</td><td class="n">7.3%↑</td></tr>
+            <tr><td>前走10着以下（大敗馬）</td><td class="n">前崩れ見直し</td><td class="n">14.3%</td><td class="n">平均平凡</td><td class="n">8.6%</td><td class="n">5.7%↑</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tbody-note">検証2025〜2026年の次走複勝率（3着以内）。各帯の中での最上位ラベルと最下位ラベルの比較。</p>
+      <p>差が最も大きいのは「前走2〜3着」で、終い加速 51.5% と スロー恩好走 40.5% の 11.0%↑。同じ2〜3着でも、後半に加速したレースで上がり上位を使った馬と、スローの前残りで上がりが平凡だった馬では、次走の複勝率がこれだけ違います。前走7〜9着の前崩れ見直し 21.8% と 平均平凡 14.5% の 7.3%↑も同じくらい大きい差です。</p>
+      <p>この方向と大きさは、学習期（2017〜2024年）でも同じように出ています。つまり後づけの偶然ではなく、10年のデータで繰り返し現れた差です。ただし後半で詳しく見るとおり、次走の人気はこの差をかなり織り込んでいます。「ラベルだけで買えば勝てる」という話ではありません。</p>
+
+      <h2 id="s2">2. 検証データと8分類の定義</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>表2：検証の設計</caption>
+          <thead><tr><th>項目</th><th>内容</th></tr></thead>
+          <tbody>
+            <tr><td>母集団</td><td>JRA平地（芝・ダート）の完走馬。前走から次走まで365日以内（中央値35日）の連続出走ペア</td></tr>
+            <tr><td>期間</td><td>2017〜2026年 409,007ペア（学習 2017〜2024年 328,707ペア／検証 2025〜2026年 80,300ペア）</td></tr>
+            <tr><td>「前走」</td><td>その馬の直近の平地完走レース（中止・取消・除外は前走にしない）</td></tr>
+            <tr><td>「次走」</td><td>その翌出走（着順・人気・単勝払戻・複勝払戻）</td></tr>
+            <tr><td>評価指標</td><td>次走複勝率（3着以内）・勝率、単勝回収率・複勝回収率（100円あたりの払戻の平均）</td></tr>
+            <tr><td>人気補正</td><td>学習期の「前走着順帯×次走人気順位（1〜18番人気）」ごとの平均複勝率を期待値とし、実績−期待とz値を算出</td></tr>
+            <tr><td>除外</td><td>障害競走、新潟芝1000m（直線・通過順が位置取りに使えないため位置系は判定外扱い）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tbody-note">2026年は12月13日までのデータ。複勝の払戻は実際の払戻ベース（5〜7頭立ての3着は複勝対象外）。</p>
+
+      <h3>8分類の判定ルール（前走1レースにつき1つ・上から優先）</h3>
+      <div class="table-wrap">
+        <table class="def-table">
+          <caption>表3：前走の走り内容8分類の定義</caption>
+          <thead><tr><th>優先</th><th>ラベル</th><th>ひとこと／判定ルール（前走の値）</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>判定外</td><td><strong>データ不足で判定できない</strong>：ペース・位置取り・上がりのいずれかが欠損（新潟芝1000mの通過順は欠損扱い）</td></tr>
+            <tr><td>2</td><td>王道押切</td><td><strong>前走1着×平均以上ペース×上がり上位</strong>：前走1着 かつ スローでない かつ 上がり3Fが上位25%以内</td></tr>
+            <tr><td>3</td><td>前傾粘投</td><td><strong>ハイペースを先行して5着以内</strong>：前傾ハイペース かつ 1コーナー通過が上位35%以内 かつ 前走5着以内</td></tr>
+            <tr><td>4</td><td>前崩れ見直し</td><td><strong>ハイペースを先行して6着以下</strong>：前傾ハイペース かつ 1コーナー通過が上位35%以内 かつ 前走6着以下</td></tr>
+            <tr><td>5</td><td>スロー恩好走</td><td><strong>スローを先行して3着以内・上がり非上位</strong>：スロー かつ 1コーナー通過が上位35%以内 かつ 前走3着以内 かつ 上がり3Fが上位25%以内でない</td></tr>
+            <tr><td>6</td><td>スロー届かず</td><td><strong>スローの後方から上がり上位でも4着以下</strong>：スロー かつ 1コーナー通過が50%より後方 かつ 前走4着以下 かつ 上がり3Fが上位25%以内 かつ「終い加速」に該当しない</td></tr>
+            <tr><td>7</td><td>終い加速</td><td><strong>上がり上位×加速ラップ（前走9着以内）</strong>：上がり3Fが上位25%以内 かつ 加速ラップ かつ 前走9着以内</td></tr>
+            <tr><td>8</td><td>平均平凡</td><td><strong>上記のどれにも当てはまらない</strong>：—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tbody-note">上から順に判定し、最初に当てはまったラベルを採用します。判定ルールの「上位25%以内」は上がり3Fのレース内順位、「上位35%以内」は1コーナー通過順の出走頭数比です。</p>
+
+      <p>判定に使う4つの指標は、次のように作っています。</p>
+      <ul>
+        <li><strong>前傾ハイペース／スロー</strong>：レースの前半3ハロンのラップを、会場×芝ダート×距離の平均と比べます（芝ダート×馬場状態の違いも補正）。平均より0.5標準偏差以上速ければ前傾ハイペース、0.5標準偏差以上遅ければスローです。</li>
+        <li><strong>加速ラップ</strong>：レースの後半3ハロンの合計が、前半3ハロンの合計より0.3標準偏差以上速いレースです（1000mなど5ハロン以下のレースは算出できません）。</li>
+        <li><strong>上がり上位</strong>：その馬の上がり3Fが、レース内で上位25%以内に入っていることです。</li>
+        <li><strong>先行</strong>：1コーナー通過順が、出走頭数の上位35%以内に入っていることです。</li>
+      </ul>
+      <p>出現率（2017〜2026年全体）は、平均平凡 73.1%、終い加速 7.8%、前崩れ見直し 6.6%、前傾粘投 4.4%、王道押切 4.2%、スロー恩好走 2.0%、スロー届かず 1.3%、判定外 0.8%でした。ラベルの名前は初心者には聞き慣れないかもしれませんが、意味は上の表のとおりで、どれも過去の通過順・上がり・レースラップから機械的に決まるものです。</p>
+
+      <h2 id="s3">3. 前走着順帯別の成績（学習2017〜2024年 vs 検証2025〜2026年）</h2>
+      <p>ここからが本題です。ラベル全体の成績は前走着順の構成が違うため、ラベル同士をそのまま比べても意味がありません。「同じ前走着順どうし」で比べます。各表は検証期の次走複勝率が高い順で、列の「人気補正後」は、検証期の実績複勝率から「同じ前走着順帯×同じ次走人気順位」の学習期平均を引いた値です。プラスなら人気以上に走っている、マイナスなら人気ほど走っていないことを意味します。</p>
+
+      <h3>3-1. 前走1着（勝った馬）：34.4% vs 25.3%</h3>
+      <div class="table-wrap">
+        <table>
+          <caption>表4：前走1着のラベル別成績</caption>
+          <thead><tr><th>ラベル</th><th class="n">学習 n</th><th class="n">学習 複勝率</th><th class="n">学習 単勝回収</th><th class="n">学習 複勝回収</th><th class="n">検証 n</th><th class="n">検証 複勝率</th><th class="n">検証 単勝回収</th><th class="n">検証 複勝回収</th><th class="n">検証 人気補正後</th></tr></thead>
+          <tbody>
+            <tr class="plus"><td>王道押切</td><td class="n">13,470</td><td class="n">32.7%</td><td class="n">72.0%</td><td class="n">78.4%</td><td class="n">3,484</td><td class="n">34.4%</td><td class="n">67.3%</td><td class="n">79.0%</td><td class="n">+1.2%↑</td></tr>
+            <tr><td>終い加速</td><td class="n">3,655</td><td class="n">34.0%</td><td class="n">74.4%</td><td class="n">80.2%</td><td class="n">820</td><td class="n">31.3%</td><td class="n">117.6%</td><td class="n">88.4%</td><td class="n">+0.5%↑</td></tr>
+            <tr><td>前傾粘投</td><td class="n">1,830</td><td class="n">27.3%</td><td class="n">69.8%</td><td class="n">70.3%</td><td class="n">555</td><td class="n">29.7%</td><td class="n">51.2%</td><td class="n">71.7%</td><td class="n">−1.3%↓</td></tr>
+            <tr><td>平均平凡</td><td class="n">5,350</td><td class="n">25.3%</td><td class="n">70.1%</td><td class="n">74.6%</td><td class="n">1,199</td><td class="n">26.3%</td><td class="n">73.1%</td><td class="n">81.8%</td><td class="n">±0.0%</td></tr>
+            <tr class="minus"><td>スロー恩好走</td><td class="n">1,410</td><td class="n">19.6%</td><td class="n">74.5%</td><td class="n">68.5%</td><td class="n">297</td><td class="n">25.3%</td><td class="n">66.7%</td><td class="n">75.0%</td><td class="n">±0.0%</td></tr>
+            <tr><td>（帯全体）</td><td class="n">25,904</td><td class="n">30.1%</td><td class="n">71.6%</td><td class="n">76.6%</td><td class="n">6,400</td><td class="n">31.6%</td><td class="n">73.1%</td><td class="n">79.7%</td><td class="n">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tbody-note">検証 人気補正後 ＝ 検証期の実績複勝率 − 前走着順帯×次走人気順位ごとの学習期平均複勝率。</p>
+      <p>同じ「前走1着」でも、<strong>王道押切 34.4%</strong> と <strong>スロー恩好走 25.3%</strong> で <strong>9.1%↑の差</strong>。学習期では 32.7% vs 19.6% で 13.0%↑差でした。</p>
+      <ul>
+        <li><strong>終い加速</strong>は学習 34.0% → 検証 31.3% で、検証では帯平均（31.6%）並みになりました。人気補正後も 学習 +2.0%↑ → 検証 +0.5%↑。1着の「上がり上位×加速」は年による振れが大きく、後述の分解では 学習 36.2%／検証 35.8% と強めに出ています。</li>
+        <li><strong>前傾粘投の1着</strong>（ハイペースを先行して押し切った勝ち馬）は 27.3% → 29.7% で帯平均を下回りました。人気補正後は −2.7%↓ → −1.3%↓。10年で帯平均を上回ったのは1年だけです。</li>
+        <li><strong>スロー恩好走</strong>（スローの前残りで勝ち・上がりは平凡）は 19.6% → 25.3% と帯最低。10年連続で帯平均割れ（0/10年）でした。</li>
+      </ul>
+
+      <h3>3-2. 前走2〜3着（好走馬）：終い加速 51.5% vs スロー恩好走 40.5%</h3>
+      <div class="table-wrap">
+        <table>
+          <caption>表5：前走2〜3着のラベル別成績</caption>
+          <thead><tr><th>ラベル</th><th class="n">学習 n</th><th class="n">学習 複勝率</th><th class="n">学習 単勝回収</th><th class="n">学習 複勝回収</th><th class="n">検証 n</th><th class="n">検証 複勝率</th><th class="n">検証 単勝回収</th><th class="n">検証 複勝回収</th><th class="n">検証 人気補正後</th></tr></thead>
+          <tbody>
+            <tr class="plus"><td>終い加速</td><td class="n">10,008</td><td class="n">51.1%</td><td class="n">78.3%</td><td class="n">82.1%</td><td class="n">2,668</td><td class="n">51.5%</td><td class="n">77.6%</td><td class="n">83.4%</td><td class="n">+3.7%↑</td></tr>
+            <tr><td>前傾粘投</td><td class="n">6,693</td><td class="n">47.4%</td><td class="n">80.7%</td><td class="n">81.6%</td><td class="n">1,986</td><td class="n">47.5%</td><td class="n">84.9%</td><td class="n">83.5%</td><td class="n">+1.0%↑</td></tr>
+            <tr><td>平均平凡</td><td class="n">29,703</td><td class="n">42.6%</td><td class="n">72.1%</td><td class="n">76.8%</td><td class="n">6,933</td><td class="n">42.4%</td><td class="n">73.7%</td><td class="n">77.9%</td><td class="n">+0.4%↑</td></tr>
+            <tr class="minus"><td>スロー恩好走</td><td class="n">5,196</td><td class="n">39.4%</td><td class="n">68.2%</td><td class="n">71.0%</td><td class="n">1,090</td><td class="n">40.5%</td><td class="n">82.9%</td><td class="n">79.9%</td><td class="n">±0.0%</td></tr>
+            <tr><td>（帯全体）</td><td class="n">51,976</td><td class="n">44.4%</td><td class="n">73.9%</td><td class="n">77.8%</td><td class="n">12,758</td><td class="n">44.8%</td><td class="n">76.6%</td><td class="n">80.1%</td><td class="n">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>同じ「前走2〜3着」で <strong>終い加速 51.5%</strong> と <strong>スロー恩好走 40.5%</strong> で <strong>11.0%↑の差</strong>（学習では 51.1% vs 39.4% で 11.7%↑差）。ここがこの検証で最も差が大きいところです。</p>
+      <ul>
+        <li><strong>終い加速</strong>は 51.1% → 51.5% とほぼ変わらず、10年連続で帯平均超え（10/10年）。年別でも 49.0〜53.7% の範囲に収まっています。人気補正後も +3.0%↑ → +3.7%↑（z=3.83）で、<strong>検証期で唯一、市場が測りきれていない上振れが残りました</strong>。単勝回収率 78.3% → 77.6%、複勝回収率 82.1% → 83.4%（帯全体 76.6%／80.1%）。</li>
+        <li><strong>前傾粘投</strong>（前傾ハイペースを先行して2〜3着）は 47.4% → 47.5% で帯平均（44.4%／44.8%）を上回ります。単勝回収率 80.7% → 84.9%。</li>
+        <li><strong>スロー恩好走</strong>（スローの前残りで2〜3着）は 39.4% → 40.5% で帯最低、10年連続で帯平均割れ（0/10年）。人気補正後は −2.7%↓ → 0前後で、検証期には人気が織り込み済みでした。</li>
+      </ul>
+
+      <h3>3-3. 前走4〜6着（惜敗馬）：前傾粘投 32.2% vs 平均平凡 25.1%</h3>
+      <div class="table-wrap">
+        <table>
+          <caption>表6：前走4〜6着のラベル別成績</caption>
+          <thead><tr><th>ラベル</th><th class="n">学習 n</th><th class="n">学習 複勝率</th><th class="n">学習 単勝回収</th><th class="n">学習 複勝回収</th><th class="n">検証 n</th><th class="n">検証 複勝率</th><th class="n">検証 単勝回収</th><th class="n">検証 複勝回収</th><th class="n">検証 人気補正後</th></tr></thead>
+          <tbody>
+            <tr class="plus"><td>前傾粘投</td><td class="n">5,291</td><td class="n">34.2%</td><td class="n">93.5%</td><td class="n">84.6%</td><td class="n">1,535</td><td class="n">32.2%</td><td class="n">95.4%</td><td class="n">79.7%</td><td class="n">−0.6%↓</td></tr>
+            <tr><td>終い加速</td><td class="n">7,841</td><td class="n">30.6%</td><td class="n">83.1%</td><td class="n">79.4%</td><td class="n">2,124</td><td class="n">29.9%</td><td class="n">84.4%</td><td class="n">78.6%</td><td class="n">+0.8%↑</td></tr>
+            <tr><td>スロー届かず</td><td class="n">2,131</td><td class="n">27.3%</td><td class="n">77.8%</td><td class="n">83.5%</td><td class="n">344</td><td class="n">27.6%</td><td class="n">97.3%</td><td class="n">78.5%</td><td class="n">+2.9%↑</td></tr>
+            <tr><td>前崩れ見直し</td><td class="n">2,326</td><td class="n">27.5%</td><td class="n">78.3%</td><td class="n">88.4%</td><td class="n">664</td><td class="n">26.8%</td><td class="n">83.4%</td><td class="n">83.5%</td><td class="n">+0.1%↑</td></tr>
+            <tr><td>平均平凡</td><td class="n">58,428</td><td class="n">25.5%</td><td class="n">72.8%</td><td class="n">76.0%</td><td class="n">14,084</td><td class="n">25.1%</td><td class="n">71.0%</td><td class="n">75.6%</td><td class="n">−0.4%↓</td></tr>
+            <tr><td>（帯全体）</td><td class="n">76,569</td><td class="n">26.7%</td><td class="n">75.6%</td><td class="n">77.5%</td><td class="n">18,869</td><td class="n">26.3%</td><td class="n">75.9%</td><td class="n">76.7%</td><td class="n">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>同じ「前走4〜6着」で <strong>前傾粘投 32.2%</strong> と <strong>平均平凡 25.1%</strong> で <strong>+7.2%↑の差</strong>（学習では 34.2% vs 25.5% で +8.7%↑差）。</p>
+      <ul>
+        <li><strong>前傾粘投</strong>（ハイペースを先行して4〜5着に粘った馬）は 34.2% → 32.2%、10年連続で帯平均超え。<strong>単勝回収率 93.5% → 95.4%</strong>（帯全体 75.6%／75.9%）、複勝回収率 84.6% → 79.7%（帯全体 77.5%／76.7%）で、<strong>回収率の妙味はこの検証で一番大きい</strong>です。10年中3年で単勝回収率が100%を超えました。</li>
+        <li><strong>終い加速</strong> 30.6% → 29.9% も帯平均（26.7%／26.3%）を上回り、10/10年。単勝回収率 83.1% → 84.4%。</li>
+        <li><strong>前崩れ見直し</strong>（この帯では6着の前傾先行馬）は 27.5% → 26.8% で帯平均並み。4〜6着では差が出にくいです。</li>
+        <li><strong>スロー届かず</strong> 27.3% → 27.6% も帯平均並み（検証はn=344で振れが大きい）。</li>
+      </ul>
+
+      <h3>3-4. 前走7〜9着（中位敗退馬）：前崩れ見直し 21.8% vs 平均平凡 14.5%</h3>
+      <div class="table-wrap">
+        <table>
+          <caption>表7：前走7〜9着のラベル別成績</caption>
+          <thead><tr><th>ラベル</th><th class="n">学習 n</th><th class="n">学習 複勝率</th><th class="n">学習 単勝回収</th><th class="n">学習 複勝回収</th><th class="n">検証 n</th><th class="n">検証 複勝率</th><th class="n">検証 単勝回収</th><th class="n">検証 複勝回収</th><th class="n">検証 人気補正後</th></tr></thead>
+          <tbody>
+            <tr class="plus"><td>前崩れ見直し</td><td class="n">6,368</td><td class="n">22.1%</td><td class="n">90.0%</td><td class="n">84.9%</td><td class="n">1,780</td><td class="n">21.8%</td><td class="n">84.5%</td><td class="n">77.8%</td><td class="n">+0.1%↑</td></tr>
+            <tr><td>終い加速</td><td class="n">3,595</td><td class="n">18.4%</td><td class="n">86.0%</td><td class="n">81.5%</td><td class="n">1,052</td><td class="n">16.7%</td><td class="n">75.7%</td><td class="n">69.3%</td><td class="n">+1.1%↑</td></tr>
+            <tr><td>スロー届かず</td><td class="n">1,077</td><td class="n">14.1%</td><td class="n">45.1%</td><td class="n">67.5%</td><td class="n">172</td><td class="n">14.5%</td><td class="n">162.4%</td><td class="n">85.1%</td><td class="n">−0.7%↓</td></tr>
+            <tr><td>平均平凡</td><td class="n">59,010</td><td class="n">14.7%</td><td class="n">75.1%</td><td class="n">74.7%</td><td class="n">14,009</td><td class="n">14.5%</td><td class="n">63.5%</td><td class="n">68.9%</td><td class="n">−0.4%↓</td></tr>
+            <tr><td>（帯全体）</td><td class="n">70,560</td><td class="n">15.6%</td><td class="n">76.5%</td><td class="n">76.0%</td><td class="n">17,125</td><td class="n">15.4%</td><td class="n">67.9%</td><td class="n">70.1%</td><td class="n">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>同じ「前走7〜9着」で <strong>前崩れ見直し 21.8%</strong> と <strong>平均平凡 14.5%</strong> で <strong>+7.3%↑の差</strong>（学習 22.1% vs 14.7% で +7.3%↑差）。</p>
+      <ul>
+        <li><strong>前崩れ見直し</strong>（前傾ハイペースを先行して崩れた馬）は 22.1% → 21.8%、10年連続で帯平均超え。単勝回収率 90.0% → 84.5%、複勝回収率 84.9% → 77.8%（帯全体 76.5%／67.9%、76.0%／70.1%）。</li>
+        <li>ただし人気補正後は +1.2%↑ → +0.1%↑。検証期の平均人気は 7.11 対 平凡 8.91 で、<strong>「ハイペースで先行して大敗した馬を見直す」ことは人気にもすでに反映されています</strong>。</li>
+        <li><strong>終い加速</strong>（上がり上位×加速で7〜9着）は 18.4% → 16.7%。学習は帯平均比 +2.8%↑（z=4.8）でしたが、検証では +1.3%↑（n=1,052、z=1.2）と弱まりました。</li>
+        <li><strong>スロー届かず</strong>は 14.1% → 14.5% で帯平均並み（学習 −1.5%↓）。この帯では機能しません。</li>
+      </ul>
+
+      <h3>3-5. 前走10着以下（大敗馬）：前崩れ見直し 14.3% vs 平均平凡 8.6%</h3>
+      <div class="table-wrap">
+        <table>
+          <caption>表8：前走10着以下のラベル別成績</caption>
+          <thead><tr><th>ラベル</th><th class="n">学習 n</th><th class="n">学習 複勝率</th><th class="n">学習 単勝回収</th><th class="n">学習 複勝回収</th><th class="n">検証 n</th><th class="n">検証 複勝率</th><th class="n">検証 単勝回収</th><th class="n">検証 複勝回収</th><th class="n">検証 人気補正後</th></tr></thead>
+          <tbody>
+            <tr class="plus"><td>前崩れ見直し</td><td class="n">12,535</td><td class="n">15.2%</td><td class="n">81.2%</td><td class="n">84.4%</td><td class="n">3,283</td><td class="n">14.3%</td><td class="n">72.9%</td><td class="n">73.0%</td><td class="n">+0.2%↑</td></tr>
+            <tr><td>スロー届かず</td><td class="n">1,321</td><td class="n">10.4%</td><td class="n">73.9%</td><td class="n">80.6%</td><td class="n">297</td><td class="n">11.1%</td><td class="n">38.0%</td><td class="n">88.8%</td><td class="n">+1.1%↑</td></tr>
+            <tr><td>平均平凡</td><td class="n">88,792</td><td class="n">8.6%</td><td class="n">63.9%</td><td class="n">64.9%</td><td class="n">21,342</td><td class="n">8.6%</td><td class="n">74.2%</td><td class="n">62.2%</td><td class="n">−0.3%↓</td></tr>
+            <tr><td>（帯全体）</td><td class="n">103,698</td><td class="n">9.4%</td><td class="n">65.9%</td><td class="n">67.3%</td><td class="n">25,148</td><td class="n">9.4%</td><td class="n">74.3%</td><td class="n">63.9%</td><td class="n">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>同じ「前走10着以下」で <strong>前崩れ見直し 14.3%</strong> と <strong>平均平凡 8.6%</strong> で <strong>+5.7%↑の差</strong>（学習 15.2% vs 8.6% で +6.6%↑差）。10年連続で帯平均超えです。</p>
+      <ul>
+        <li><strong>前崩れ見直し</strong>（前傾ハイペースを先行して10着以下）は 15.2% → 14.3%。単勝回収率 81.2% → 72.9%（帯全体 65.9%／74.3%）、複勝回収率 84.4% → 73.0%（帯全体 67.3%／63.9%）。人気補正後は +1.9%↑ → +0.2%↑で、こちらも市場は大体織り込み済みです。</li>
+        <li><strong>スロー届かず</strong>（スローの後方から上がり上位でも10着以下）は 10.4% → 11.1%（n=297）。人気補正後 +1.4%↑ → +1.1%↑ですが、検証はnが小さく（z=0.6）、判断材料としては弱いです。</li>
+      </ul>
+      <p class="tbody-note">※ 判定外はデータ欠損のため表から除外（検証 1着 24.4%、2〜3着 22.2%、4〜6着 25.4%、7〜9着 11.6%、10着以下 9.7%）。</p>
+
+      <h2 id="s4">4. 効いた3パターンと2つの罠</h2>
+      <p>5つの帯を並べると、同じ方向で繰り返し効いたパターンと、逆に割り引くべきパターンがはっきり分かれます。</p>
+      <h3>効いた3パターン（＋番外）</h3>
+      <ol>
+        <li><strong>① 終い加速（前走2〜3着）</strong>：上がり上位×加速ラップ。検証 51.5% 対 帯全体 44.8% で +6.6%↑（学習 +6.7%↑）。10年連続で帯平均超え。人気補正後も 学習 +3.0%↑ → 検証 +3.7%↑（z=3.83）。</li>
+        <li><strong>② 前崩れ見直し（前走7〜9着・10着以下）</strong>：前傾ハイペース×先行×6着以下。前走7〜9着は 検証 21.8% 対 15.4% で +6.4%↑（学習 +6.5%↑）、前走10着以下は 検証 14.3% 対 9.4% で +4.9%↑（学習 +5.8%↑）。どちらも10年連続で帯平均超え。ただし人気補正後はほぼ0で、人気も「ハイペース先行の大敗は見直す」と認識済みです。</li>
+        <li><strong>③ 前傾粘投（前走4〜6着）</strong>：前傾ハイペース×先行×5着以内。検証 32.2% 対 帯全体 26.3% で +5.9%↑（学習 +7.5%↑）。単勝回収率は 検証 95.4%／学習 93.5% で、帯平均（75.9%／75.6%）を大きく上回ります。10年連続で帯平均超え。</li>
+        <li><strong>番外 王道押切（前走1着）</strong>：前走1着×平均以上ペース×上がり上位。検証 34.4% 対 31.6% で +2.8%↑（学習 +2.5%↑）。10年連続で帯平均超え。</li>
+      </ol>
+      <h3>2つの罠</h3>
+      <ul>
+        <li><strong>罠① スロー恩好走</strong>（スロー×先行×3着以内×上がり非上位＝スローの前残り好走）：前走1着 検証 25.3% 対 31.6% で −6.3%↓（学習 −10.5%↓）。前走2〜3着 検証 40.5% 対 44.8% で −4.4%↓（学習 −5.0%↓）。<strong>10年中10年、一度も帯平均を上回りませんでした</strong>。学習期は人気補正後も −2.8%↓／−2.7%↓でプラスに傾いていましたが、検証期には人気が追いついて0前後になっています。</li>
+        <li><strong>罠② 前傾粘投の「前走1着」</strong>：ハイペースを先行して勝ち切った馬は、人気補正後 学習 −2.7%↓ → 検証 −1.3%↓で、帯平均超えは10年中1年だけ。<strong>同じ前傾粘投でも「前走1着」と「前走4〜6着」で評価が逆</strong>になります。4〜6着で粘った馬は買い、1着で押し切った馬はやや割引、という整理です。</li>
+      </ul>
+
+      <h2 id="s5">5. 人気補正：市場はどこまで織り込んでいるか</h2>
+      <p>「同じ前走着順の中でこのラベルは複勝率が高い」だけなら、まだ人気に反映されていない可能性があります。そこで、前走着順帯×次走人気順位（1〜18番人気）ごとの平均複勝率を学習期で求め、それを期待値として、検証期の実績がどれだけ上回ったかを見ました。</p>
+      <div class="table-wrap">
+        <table>
+          <caption>表9：人気補正後の実績−期待（学習2017〜2024年／検証2025〜2026年）</caption>
+          <thead><tr><th>前走帯</th><th>ラベル</th><th class="n">学習 実績</th><th class="n">学習 期待</th><th class="n">学習 差</th><th class="n">学習 z</th><th class="n">検証 実績</th><th class="n">検証 期待</th><th class="n">検証 差</th><th class="n">検証 z</th></tr></thead>
+          <tbody>
+            <tr><td>前走1着</td><td>終い加速</td><td class="n">34.0%</td><td class="n">32.0%</td><td class="n">+2.0%↑</td><td class="n">2.57</td><td class="n">31.3%</td><td class="n">30.9%</td><td class="n">+0.5%↑</td><td class="n">0.30</td></tr>
+            <tr class="minus"><td>前走1着</td><td>前傾粘投</td><td class="n">27.3%</td><td class="n">29.9%</td><td class="n">−2.7%↓</td><td class="n">−2.49</td><td class="n">29.7%</td><td class="n">31.1%</td><td class="n">−1.3%↓</td><td class="n">−0.67</td></tr>
+            <tr class="minus"><td>前走1着</td><td>スロー恩好走</td><td class="n">19.6%</td><td class="n">22.4%</td><td class="n">−2.8%↓</td><td class="n">−2.51</td><td class="n">25.3%</td><td class="n">25.3%</td><td class="n">±0.0%</td><td class="n">0.00</td></tr>
+            <tr><td>前走1着</td><td>王道押切</td><td class="n">32.7%</td><td class="n">32.1%</td><td class="n">+0.6%↑</td><td class="n">1.37</td><td class="n">34.4%</td><td class="n">33.1%</td><td class="n">+1.2%↑</td><td class="n">1.53</td></tr>
+            <tr class="plus"><td>前走2〜3着</td><td>終い加速</td><td class="n">51.1%</td><td class="n">48.1%</td><td class="n">+3.0%↑</td><td class="n">6.06</td><td class="n">51.5%</td><td class="n">47.8%</td><td class="n">+3.7%↑</td><td class="n">3.83</td></tr>
+            <tr><td>前走2〜3着</td><td>前傾粘投</td><td class="n">47.4%</td><td class="n">46.9%</td><td class="n">+0.5%↑</td><td class="n">0.85</td><td class="n">47.5%</td><td class="n">46.5%</td><td class="n">+1.0%↑</td><td class="n">0.92</td></tr>
+            <tr class="minus"><td>前走2〜3着</td><td>スロー恩好走</td><td class="n">39.4%</td><td class="n">42.1%</td><td class="n">−2.7%↓</td><td class="n">−3.94</td><td class="n">40.5%</td><td class="n">40.4%</td><td class="n">±0.0%</td><td class="n">0.02</td></tr>
+            <tr><td>前走4〜6着</td><td>終い加速</td><td class="n">30.6%</td><td class="n">29.4%</td><td class="n">+1.1%↑</td><td class="n">2.20</td><td class="n">29.9%</td><td class="n">29.1%</td><td class="n">+0.8%↑</td><td class="n">0.85</td></tr>
+            <tr><td>前走4〜6着</td><td>前傾粘投</td><td class="n">34.2%</td><td class="n">32.6%</td><td class="n">+1.6%↑</td><td class="n">2.47</td><td class="n">32.2%</td><td class="n">32.8%</td><td class="n">−0.6%↓</td><td class="n">−0.46</td></tr>
+            <tr><td>前走4〜6着</td><td>前崩れ見直し</td><td class="n">27.5%</td><td class="n">26.9%</td><td class="n">+0.6%↑</td><td class="n">0.62</td><td class="n">26.8%</td><td class="n">26.7%</td><td class="n">+0.1%↑</td><td class="n">0.09</td></tr>
+            <tr><td>前走4〜6着</td><td>スロー届かず</td><td class="n">27.3%</td><td class="n">25.8%</td><td class="n">+1.6%↑</td><td class="n">1.63</td><td class="n">27.6%</td><td class="n">24.7%</td><td class="n">+2.9%↑</td><td class="n">1.27</td></tr>
+            <tr><td>前走7〜9着</td><td>終い加速</td><td class="n">18.4%</td><td class="n">16.6%</td><td class="n">+1.8%↑</td><td class="n">2.84</td><td class="n">16.7%</td><td class="n">15.6%</td><td class="n">+1.1%↑</td><td class="n">1.02</td></tr>
+            <tr><td>前走7〜9着</td><td>前崩れ見直し</td><td class="n">22.1%</td><td class="n">20.9%</td><td class="n">+1.1%↑</td><td class="n">2.26</td><td class="n">21.8%</td><td class="n">21.7%</td><td class="n">+0.1%↑</td><td class="n">0.10</td></tr>
+            <tr><td>前走7〜9着</td><td>スロー届かず</td><td class="n">14.1%</td><td class="n">15.0%</td><td class="n">−0.9%↓</td><td class="n">−0.80</td><td class="n">14.5%</td><td class="n">15.2%</td><td class="n">−0.7%↓</td><td class="n">−0.26</td></tr>
+            <tr><td>前走10着以下</td><td>前崩れ見直し</td><td class="n">15.2%</td><td class="n">13.3%</td><td class="n">+1.9%↑</td><td class="n">6.10</td><td class="n">14.3%</td><td class="n">14.1%</td><td class="n">+0.2%↑</td><td class="n">0.30</td></tr>
+            <tr><td>前走10着以下</td><td>スロー届かず</td><td class="n">10.4%</td><td class="n">8.9%</td><td class="n">+1.4%↑</td><td class="n">1.82</td><td class="n">11.1%</td><td class="n">10.0%</td><td class="n">+1.1%↑</td><td class="n">0.64</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tbody-note">期待＝前走着順帯×次走人気順位（1〜18番人気）ごとの学習期平均複勝率。差＝実績−期待。z値は二項近似。</p>
+      <ul>
+        <li>検証期に z が2を超えてプラスだったのは<strong>「前走2〜3着の終い加速」（+3.7%↑、z=3.83）だけ</strong>です。次いで 前走1着の王道押切（+1.2%↑、z=1.53）、前走4〜6着のスロー届かず（+2.9%↑、z=1.27、n小）、前走7〜9着の終い加速（+1.1%↑、z=1.02）が続きます。</li>
+        <li>学習期に大きくプラスだった前崩れ見直し（10着以下 +1.9%↑、z=6.10／7〜9着 +1.1%↑、z=2.26）は、検証ではほぼ0です。<strong>「効く」と言えるのは素の複勝率の差（同じ前走着順内の比較）であり、市場の先を行くほどの優位ではない</strong>というのが正直なところです。</li>
+        <li>学習期にマイナスだったスロー恩好走（1着 −2.8%↓、z=−2.51／2〜3着 −2.7%↓、z=−3.94）は、検証では0前後。人気（オッズ）が追いついた形です。</li>
+        <li>前傾粘投の「前走1着」は 学習 −2.7%↓ → 検証 −1.3%↓ でマイナスが続きます。同じ前傾粘投でも「1着」と「4〜6着」で評価がまる逆（4〜6着は学習 +1.6%↑）です。</li>
+      </ul>
+
+      <h2 id="s6">6. 分解：核になっているのは「上がり上位」×「加速ラップ」の掛け合わせ</h2>
+      <p>「終い加速」の効果が、上がり順位だけ・加速ラップだけのどちらで出ているのかを、ラベルを付けない素のフラグの2×2で確認しました（学習2024年以前／検証2025〜2026年）。</p>
+      <div class="table-wrap">
+        <table>
+          <caption>表10：上がり上位×加速ラップの2×2分解（次走複勝率・n・人気補正後）</caption>
+          <thead><tr><th>前走帯</th><th>時期</th><th class="n">上がり上位×加速</th><th class="n">上がり上位×非加速</th><th class="n">上がり上位でない×加速</th><th class="n">どちらも非該当</th></tr></thead>
+          <tbody>
+            <tr><td>前走1着</td><td>学習</td><td class="n">36.2%（n=7,415／+2.3%↑）</td><td class="n">29.7%（n=12,075／−0.2%↓）</td><td class="n">24.7%（n=1,925／−1.9%↓）</td><td class="n">23.6%（n=4,489／−2.5%↓）</td></tr>
+            <tr><td>前走1着</td><td>検証</td><td class="n">35.8%（n=1,994／+1.8%↑）</td><td class="n">31.6%（n=2,756／+0.7%↑）</td><td class="n">28.0%（n=574／+0.1%↑）</td><td class="n">25.6%（n=1,076／−1.6%↓）</td></tr>
+            <tr class="plus"><td>前走2〜3着</td><td>学習</td><td class="n">51.3%（n=10,383／+3.0%↑）</td><td class="n">45.5%（n=17,683／+0.8%↑）</td><td class="n">40.7%（n=8,349／−1.5%↓）</td><td class="n">40.5%（n=15,561／−2.2%↓）</td></tr>
+            <tr><td>前走2〜3着</td><td>検証</td><td class="n">52.3%（n=2,795／+4.2%↑）</td><td class="n">45.4%（n=3,912／+2.1%↑）</td><td class="n">41.0%（n=2,374／−0.6%↓）</td><td class="n">41.0%（n=3,677／−1.2%↓）</td></tr>
+            <tr><td>前走4〜6着</td><td>学習</td><td class="n">30.6%（n=7,884／+1.1%↑）</td><td class="n">26.3%（n=15,813／−0.1%↓）</td><td class="n">25.5%（n=19,822／−0.4%↓）</td><td class="n">26.6%（n=33,050／±0.0%）</td></tr>
+            <tr><td>前走4〜6着</td><td>検証</td><td class="n">30.1%（n=2,136／+0.9%↑）</td><td class="n">26.3%（n=3,618／+0.4%↑）</td><td class="n">24.6%（n=5,522／−1.1%↓）</td><td class="n">26.5%（n=7,593／±0.0%）</td></tr>
+            <tr><td>前走7〜9着</td><td>学習</td><td class="n">18.4%（n=3,595／+1.8%↑）</td><td class="n">14.1%（n=7,644／−0.7%↓）</td><td class="n">14.6%（n=21,821／−0.5%↓）</td><td class="n">16.2%（n=37,500／+0.3%↑）</td></tr>
+            <tr><td>前走7〜9着</td><td>検証</td><td class="n">16.7%（n=1,052／+1.1%↑）</td><td class="n">15.9%（n=1,835／+1.0%↑）</td><td class="n">14.4%（n=5,893／−0.8%↓）</td><td class="n">15.8%（n=8,345／−0.3%↓）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tbody-note">（）内はnと人気補正後（実績複勝率−同帯×同人気順位の学習期平均）。</p>
+      <ul>
+        <li><strong>「上がり上位×加速」が4つの帯すべてで最上位</strong>に立ちました。特に前走2〜3着では 学習 51.3%（人気補正 +3.0%↑）→ 検証 52.3%（+4.2%↑）。前走1着では 36.2%（+2.3%↑）→ 35.8%（+1.8%↑）です。</li>
+        <li>「上がり上位×非加速」は 45.5% → 45.4%（2〜3着）と平均並み、「上がり上位でない×加速」は 40.7% → 41.0%（2〜3着）で下位。<strong>どちらか片方だけでは足りず、両方そろって初めて上振れする</strong>ことが分かります。</li>
+        <li>前走4〜6着でも 30.6% → 30.1%（人気補正 +1.1%↑ → +0.9%↑）と、帯平均（26.7% → 26.3%）を学習 +3.9%↑・検証 +3.8%↑ 上回りました。</li>
+      </ul>
+
+      <h2 id="s7">7. 年別の再現性（2017〜2026年）</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>表11：主要ラベルの年別 次走複勝率（%）と帯平均超え年数</caption>
+          <thead><tr><th>ラベル（前走帯）</th><th class="n">2017</th><th class="n">2018</th><th class="n">2019</th><th class="n">2020</th><th class="n">2021</th><th class="n">2022</th><th class="n">2023</th><th class="n">2024</th><th class="n">2025</th><th class="n">2026</th><th class="n">帯平均超え</th></tr></thead>
+          <tbody>
+            <tr class="plus"><td>終い加速（前走2〜3着）</td><td class="n">49.0</td><td class="n">51.9</td><td class="n">51.3</td><td class="n">49.6</td><td class="n">52.4</td><td class="n">50.6</td><td class="n">53.7</td><td class="n">50.7</td><td class="n">50.4</td><td class="n">52.5</td><td class="n">10/10年</td></tr>
+            <tr><td>終い加速（前走4〜6着）</td><td class="n">31.2</td><td class="n">30.8</td><td class="n">32.4</td><td class="n">28.8</td><td class="n">31.0</td><td class="n">30.2</td><td class="n">30.2</td><td class="n">29.6</td><td class="n">31.1</td><td class="n">28.8</td><td class="n">10/10年</td></tr>
+            <tr><td>前崩れ見直し（前走7〜9着）</td><td class="n">20.8</td><td class="n">20.6</td><td class="n">21.7</td><td class="n">23.5</td><td class="n">23.0</td><td class="n">23.5</td><td class="n">20.9</td><td class="n">22.2</td><td class="n">22.4</td><td class="n">21.2</td><td class="n">10/10年</td></tr>
+            <tr><td>前崩れ見直し（前走10着以下）</td><td class="n">15.2</td><td class="n">14.0</td><td class="n">14.3</td><td class="n">15.7</td><td class="n">15.9</td><td class="n">15.5</td><td class="n">15.1</td><td class="n">15.4</td><td class="n">13.6</td><td class="n">14.9</td><td class="n">10/10年</td></tr>
+            <tr><td>前傾粘投（前走4〜6着）</td><td class="n">34.1</td><td class="n">34.6</td><td class="n">35.7</td><td class="n">32.6</td><td class="n">33.2</td><td class="n">34.6</td><td class="n">34.9</td><td class="n">34.4</td><td class="n">31.0</td><td class="n">33.4</td><td class="n">10/10年</td></tr>
+            <tr><td>前傾粘投（前走2〜3着）</td><td class="n">46.0</td><td class="n">46.6</td><td class="n">50.9</td><td class="n">45.9</td><td class="n">47.2</td><td class="n">47.7</td><td class="n">45.3</td><td class="n">49.5</td><td class="n">47.1</td><td class="n">48.0</td><td class="n">10/10年</td></tr>
+            <tr><td>王道押切（前走1着）</td><td class="n">30.7</td><td class="n">32.4</td><td class="n">31.9</td><td class="n">32.1</td><td class="n">31.6</td><td class="n">35.2</td><td class="n">33.2</td><td class="n">33.9</td><td class="n">35.0</td><td class="n">33.7</td><td class="n">10/10年</td></tr>
+            <tr class="minus"><td>スロー恩好走（前走1着）</td><td class="n">18.1</td><td class="n">19.9</td><td class="n">19.5</td><td class="n">17.5</td><td class="n">20.1</td><td class="n">22.3</td><td class="n">19.5</td><td class="n">21.2</td><td class="n">25.0</td><td class="n">25.5</td><td class="n">0/10年</td></tr>
+            <tr class="minus"><td>スロー恩好走（前走2〜3着）</td><td class="n">38.6</td><td class="n">39.4</td><td class="n">40.1</td><td class="n">38.4</td><td class="n">40.2</td><td class="n">40.0</td><td class="n">40.3</td><td class="n">38.5</td><td class="n">40.6</td><td class="n">40.3</td><td class="n">0/10年</td></tr>
+            <tr class="minus"><td>前傾粘投（前走1着）</td><td class="n">23.6</td><td class="n">28.9</td><td class="n">29.0</td><td class="n">27.6</td><td class="n">28.2</td><td class="n">25.8</td><td class="n">32.5</td><td class="n">23.3</td><td class="n">31.0</td><td class="n">28.5</td><td class="n">1/10年</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tbody-note">各セルは次走複勝率（%）。年ごとに前走着順帯の平均（前走1着 約30〜32%、2〜3着 約44〜45%、4〜6着 約26〜27%、7〜9着 約15〜16%、10着以下 約9.4%）と比較。</p>
+      <p>効いたラベルは、学習期と検証期を分けても年ごとに安定していました。終い加速（前走2〜3着）は10年連続で帯平均超え、年別の範囲は49.0〜53.7%。前崩れ見直し、前傾粘投（前走4〜6着・2〜3着）、王道押切もすべて10/10年です。一方で、スロー恩好走は前走1着・2〜3着とも10年すべてで帯平均を下回り（0/10年）、前傾粘投の「前走1着」は1/10年で、帯平均を上回ったのは1年だけでした。</p>
+
+      <h2 id="s8">8. 実戦での使い方と、この検証の限界</h2>
+      <p>買い目に効かせるなら、同じ前走着順帯の中での序列として使うのが現実的です（検証2025〜2026年の次走複勝率）。</p>
+      <ul>
+        <li><strong>前走1着</strong>：王道押切 34.4% ＞ 終い加速 31.3% ＞ 前傾粘投 29.7% ＞ 平均平凡 26.3% ＞ スロー恩好走 25.3%</li>
+        <li><strong>前走2〜3着</strong>：終い加速 51.5% ＞ 前傾粘投 47.5% ＞ 平均平凡 42.4% ＞ スロー恩好走 40.5%</li>
+        <li><strong>前走4〜6着</strong>：前傾粘投 32.2%（単勝回収率95.4%）＞ 終い加速 29.9% ＞ スロー届かず 27.6% ≧ 前崩れ見直し 26.8% ≧ 平均平凡 25.1%</li>
+        <li><strong>前走7〜9着</strong>：前崩れ見直し 21.8% ＞ 終い加速 16.7% ＞ スロー届かず 14.5% ≧ 平均平凡 14.5%</li>
+        <li><strong>前走10着以下</strong>：前崩れ見直し 14.3% ＞ スロー届かず 11.1% ＞ 平均平凡 8.6%</li>
+      </ul>
+      <p>過大評価に注意するなら、スロー恩好走（前走1着・2〜3着とも帯最低、10年連続で帯平均割れ）と、前傾粘投の「前走1着」です。</p>
+      <p>そして、この検証で一番大事な前提が回収率です。<strong>10年・全ラベル・全年で、単勝回収率が安定して100%を超えるラベルはありませんでした。</strong>安定して最も高い水準にあるのは前傾粘投（前走4〜6着）の単勝回収率で、10年平均 93.8%（学習 93.5% → 検証 95.4%、10年中3年が100%超え）。「見つけた機械買い」ではなく、<strong>同じ前走着順の馬を比べる物差し</strong>（例：前走4〜6着の馬は前傾粘投なら買い、スロー恩好走なら割引）として使うのが現実的です。</p>
+      <p>限界も記します。前半ペースは先頭の前半3ハロンのラップ基準で、馬場補正は「芝ダート×馬場状態の平均残差」を足す簡易なものです（含水率・クッション値までは入れていません）。着差の直接データは2021年以降しかないため、10年で条件を揃えるためにラベルには使っていません。「外を回した」「詰まった」といった不利の直接データもないため、展開不利・大敗見直しは「前傾ハイペース×先行×6着以下」で代理しています。新潟芝1000m（直線）は通過順を位置取りに使えないため判定外です。しきい値（0.5標準偏差、0.3標準偏差、上位25%、1コーナー通過35%など）は学習期の分布を見て設計しており、過学習の懸念は検証期で確認しました。2026年は12月13日までの部分データで、単勝回収率は少数の高配当で振れやすい（特にn<500のセル）ため、複勝率とnを併記して読んでください。</p>
+
+      <h2 id="s9">9. まとめ</h2>
+      <p>JRA平地2017〜2026年の連続出走ペア409,007件を集計すると、同じ前走着順でも前走の走り内容で次走の複勝率は大きく違いました。同じ「前走2〜3着」なら終い加速 51.5% と スロー恩好走 40.5% で 11.0%↑の差（検証2025〜2026年）、同じ「前走7〜9着」なら前崩れ見直し 21.8% と 平均平凡 14.5% で 7.3%↑の差です。効いたのは終い加速・前崩れ見直し・前傾粘投（前走4〜6着）の3パターンで、10年連続で帯平均を上回りました。罠はスロー恩好走と前傾粘投の「前走1着」です。</p>
+      <p>ただし、人気補正後に検証期でもはっきり残ったのは「終い加速（前走2〜3着）」の +3.7%↑だけで、単体で機械的に買って100%を超えるラベルはありません。前走の走り内容8分類は、前走着順だけで馬を切ったり買ったりする前に、同じ着順の中で優先順位を付けるための物差しとして使ってください。</p>
+
+      <div class="note">
+        本記事の数値はJRA平地2017〜2026年（2026年は12月13日まで）の連続出走ペア409,007件の集計です。複勝率は3着以内、単勝回収率・複勝回収率は100円あたりの払戻の平均、人気補正後は前走着順帯×次走人気順位ごとの学習期平均複勝率との差です。統計的な記録であり、的中や利益を保証しません。馬券の購入は20歳になってから、ご自身の判断でお楽しみください。
+      </div>
+
+      <p class="source-note">※本記事は、JRA公式発表の過去レース結果等をもとに、当サイトが独自に集計・作成したものです。集計方法・対象期間は本文および記事末の注記のとおりです。馬券の購入はご自身の判断・責任でお願いします。</p>
+      <div class="author-box">
+        <img src="profile.png" alt="おる" class="author-avatar">
+        <div>
+          <p class="author-name">おる（ORU）｜おるの重賞予想ラボ 管理人</p>
+          <p class="author-desc">競馬歴9年。JRA公式発表の過去レース結果を独自に集計し、経験則が本当に効くのかをデータで確かめる検証コラムを連載しています。X（<a href="https://x.com/keiba114ne" target="_blank" rel="noopener noreferrer">@keiba114ne</a>）でも情報を発信しています。</p>
+        </div>
+      </div>
+      <div class="related-box">
+        <p class="related-title">あわせて読みたい</p>
+        <ul>
+          <li><a href="column-tataki-rotation.html">【叩き2戦目・3戦目検証】休み明けローテで複勝率はどう変わるか 30万出走で確かめる</a></li>
+          <li><a href="column-course-characteristics.html">【コース別検証】脚質・ラップ・人気信頼度を16,638レースで比較</a></li>
+          <li><a href="arima-2026.html">有馬記念2026 過去10年データ分析・傾向（終了アーカイブ）</a></li>
+        </ul>
+      </div>
+      <div class="pager">
+        <a href="column-age4-weight.html" class="ghost">← 前のコラム：明け4歳・斤量増の検証</a>
+        <a href="columns.html">コラム一覧へ →</a>
+      </div>
+    </article>
+
+  </main>
+
+  <footer>
+    <nav class="footer-nav">
+      <a href="index.html">トップ</a>
+      <a href="jra.html">全レースAI予想</a>
+      <a href="columns.html">データ検証コラム</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="about.html">運営者情報</a>
+      <a href="contact.html">お問い合わせ</a>
+    </nav>
+    <p class="footer-copy">&copy; 2026 おるの重賞予想ラボ All Rights Reserved.<br>
+    掲載するデータは過去のレース結果を集計した統計的な記録です。的中や利益を保証するものではありません。<br>
+    馬券の購入は20歳になってから。無理のない資金でお楽しみください。</p>
+  </footer>
+
+</body>
+</html>
